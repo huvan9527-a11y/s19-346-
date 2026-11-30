@@ -23,54 +23,6 @@
   },
   "pending_intents": {},
   "notifications": {
-    "2026-11-16|STATUS|MARKET_GATE|INDEX_NONPOSITIVE": {
-      "key": "2026-11-16|STATUS|MARKET_GATE|INDEX_NONPOSITIVE",
-      "title": "S19 风险提醒｜禁止模拟新开仓",
-      "body": "模拟仓门槛：禁止模拟新开仓；883958涨幅 -0.32%。883958当日涨幅不大于0%。原选股信号仍有效，不代表成交。\n指数行情时间：2026-11-16T09:31:00+08:00；这是当时读数，不是收盘值。\n\n记录编号：2026-11-16|STATUS|MARKET_GATE|INDEX_NONPOSITIVE",
-      "status": "sent",
-      "created_at": "2026-11-16T09:31:23.958218+08:00",
-      "expires_at": "2026-11-16T09:41:23.958218+08:00",
-      "attempts": 1,
-      "next_attempt": "2026-11-16T09:31:23.958218+08:00",
-      "live_signal": true,
-      "sent_at": "2026-11-16T09:31:28.966003+08:00"
-    },
-    "2026-11-16|STATUS|NO_SIGNAL": {
-      "key": "2026-11-16|STATUS|NO_SIGNAL",
-      "title": "S19 扫描正常｜本轮暂无候选",
-      "body": "2026-11-16T09:35:04.123594+08:00\n当日实时池已成功获取，本轮没有通过全部S19条件的股票。后续继续监控。\n\n记录编号：2026-11-16|STATUS|NO_SIGNAL",
-      "status": "sent",
-      "created_at": "2026-11-16T09:35:04.123594+08:00",
-      "expires_at": "2026-11-16T09:37:04.123594+08:00",
-      "attempts": 1,
-      "next_attempt": "2026-11-16T09:35:04.123594+08:00",
-      "live_signal": true,
-      "sent_at": "2026-11-16T09:35:09.131084+08:00"
-    },
-    "2026-11-19|STATUS|NO_SIGNAL": {
-      "key": "2026-11-19|STATUS|NO_SIGNAL",
-      "title": "S19 扫描正常｜本轮暂无候选",
-      "body": "2026-11-19T10:50:36.532431+08:00\n当日实时池已成功获取，本轮没有通过全部S19条件的股票。后续继续监控。\n\n记录编号：2026-11-19|STATUS|NO_SIGNAL",
-      "status": "sent",
-      "created_at": "2026-11-19T10:50:36.532431+08:00",
-      "expires_at": "2026-11-19T10:52:36.532431+08:00",
-      "attempts": 1,
-      "next_attempt": "2026-11-19T10:50:36.532431+08:00",
-      "live_signal": true,
-      "sent_at": "2026-11-19T10:50:41.538811+08:00"
-    },
-    "2026-11-20|STATUS|NO_SIGNAL": {
-      "key": "2026-11-20|STATUS|NO_SIGNAL",
-      "title": "S19 扫描正常｜本轮暂无候选",
-      "body": "2026-11-20T10:39:42.543367+08:00\n当日实时池已成功获取，本轮没有通过全部S19条件的股票。后续继续监控。\n\n记录编号：2026-11-20|STATUS|NO_SIGNAL",
-      "status": "sent",
-      "created_at": "2026-11-20T10:39:42.543367+08:00",
-      "expires_at": "2026-11-20T10:41:42.543367+08:00",
-      "attempts": 1,
-      "next_attempt": "2026-11-20T10:39:42.543367+08:00",
-      "live_signal": true,
-      "sent_at": "2026-11-20T10:39:47.547430+08:00"
-    },
     "2026-11-23|STATUS|NO_SIGNAL": {
       "key": "2026-11-23|STATUS|NO_SIGNAL",
       "title": "S19 扫描正常｜本轮暂无候选",
@@ -110,7 +62,7 @@
   },
   "fill_ids": [],
   "schema": "s19-session-v2",
-  "engine_day": "2026-11-23",
+  "engine_day": "2026-11-30",
   "phase": "morning",
   "day_activity": {
     "2026-11-23": {
@@ -124,7 +76,7 @@
       }
     }
   },
-  "saved_at": "2026-11-23T11:31:01.393994+08:00",
+  "saved_at": "2026-11-30T10:58:51.368139+08:00",
   "equity": 200000,
   "valuation_at": "2026-11-23T11:30:56.391966+08:00",
   "health": {
