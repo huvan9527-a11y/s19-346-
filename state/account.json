@@ -22,61 +22,13 @@
     "note": "Preserved existing paper account and history; no new market data or fills inferred."
   },
   "pending_intents": {},
-  "notifications": {
-    "2026-11-23|STATUS|NO_SIGNAL": {
-      "key": "2026-11-23|STATUS|NO_SIGNAL",
-      "title": "S19 扫描正常｜本轮暂无候选",
-      "body": "2026-11-23T09:59:45.456975+08:00\n当日实时池已成功获取，本轮没有通过全部S19条件的股票。后续继续监控。\n\n记录编号：2026-11-23|STATUS|NO_SIGNAL",
-      "status": "sent",
-      "created_at": "2026-11-23T09:59:45.456975+08:00",
-      "expires_at": "2026-11-23T10:01:45.456975+08:00",
-      "attempts": 1,
-      "next_attempt": "2026-11-23T09:59:45.456975+08:00",
-      "live_signal": true,
-      "sent_at": "2026-11-23T09:59:50.463148+08:00"
-    },
-    "2026-11-23|605018|UNFILLED": {
-      "key": "2026-11-23|605018|UNFILLED",
-      "title": "S19 已封板/未成交｜长华集团",
-      "body": "2026-11-23T10:00:46.734166+08:00\n605018 长华集团｜人形机器人｜龙头\n题材封板4只；连板2\n模拟仓门槛：禁止模拟新开仓；883958涨幅 不可用。883958涨幅不可用/过期。原选股信号仍有效，不代表成交。\n指数行情时间：None；这是当时读数，不是收盘值。\n候选来自当日实时池；提醒不等于模拟买入。\n扫描证据：45097609622-1:37\n\n记录编号：2026-11-23|605018|UNFILLED",
-      "status": "sent",
-      "created_at": "2026-11-23T10:00:46.734166+08:00",
-      "expires_at": "2026-11-23T10:02:46.734166+08:00",
-      "attempts": 1,
-      "next_attempt": "2026-11-23T10:00:46.734166+08:00",
-      "live_signal": true,
-      "sent_at": "2026-11-23T10:00:52.458002+08:00"
-    },
-    "2026-11-23|STATUS|MARKET_GATE|INDEX_NONPOSITIVE": {
-      "key": "2026-11-23|STATUS|MARKET_GATE|INDEX_NONPOSITIVE",
-      "title": "S19 风险提醒｜禁止模拟新开仓",
-      "body": "模拟仓门槛：禁止模拟新开仓；883958涨幅 -0.23%。883958当日涨幅不大于0%。原选股信号仍有效，不代表成交。\n指数行情时间：2026-11-23T10:46:00+08:00；这是当时读数，不是收盘值。\n\n记录编号：2026-11-23|STATUS|MARKET_GATE|INDEX_NONPOSITIVE",
-      "status": "sent",
-      "created_at": "2026-11-23T10:46:39.573977+08:00",
-      "expires_at": "2026-11-23T10:56:39.573977+08:00",
-      "attempts": 1,
-      "next_attempt": "2026-11-23T10:46:39.573977+08:00",
-      "live_signal": true,
-      "sent_at": "2026-11-23T10:46:44.583601+08:00"
-    }
-  },
+  "notifications": {},
   "fill_ids": [],
   "schema": "s19-session-v2",
-  "engine_day": "2026-11-30",
-  "phase": "morning",
-  "day_activity": {
-    "2026-11-23": {
-      "605018": {
-        "first_selected_at": "2026-11-23T10:00:46.734166+08:00",
-        "first_evidence": "45097609622-1:37",
-        "name": "长华集团",
-        "theme": "人形机器人",
-        "role": "龙头",
-        "selection_scans": 372
-      }
-    }
-  },
-  "saved_at": "2026-11-30T11:31:04.035708+08:00",
+  "engine_day": "2026-12-03",
+  "phase": "afternoon",
+  "day_activity": {},
+  "saved_at": "2026-12-03T12:55:06.009578+08:00",
   "equity": 200000,
   "valuation_at": "2026-11-30T11:30:59.034048+08:00",
   "health": {
