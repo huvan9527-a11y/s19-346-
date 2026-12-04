@@ -2,15 +2,15 @@
   "cash": 200000,
   "positions": {},
   "last_scan_date": "2026-12-04",
-  "last_scan_time": "09:56:05",
+  "last_scan_time": "10:01:10",
   "pool_date": "2026-12-04",
   "pool_seen_nonempty": true,
   "valuation_stale_codes": [],
   "market_gate": {
     "allowed": true,
-    "index_pct": 0.0468990509663314,
-    "index_time": "2026-12-04T09:55:00+08:00",
-    "checked_at": "2026-12-04T09:56:05.203073+08:00",
+    "index_pct": 0.07403516143853484,
+    "index_time": "2026-12-04T10:00:00+08:00",
+    "checked_at": "2026-12-04T10:01:10.712072+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
     "reason": "连板指数开仓门槛满足",
@@ -96,7 +96,7 @@
         "name": "神州信息",
         "theme": "量子科技",
         "role": "龙头",
-        "selection_scans": 58
+        "selection_scans": 112
       },
       "003029": {
         "first_selected_at": "2026-12-04T09:50:43.206684+08:00",
@@ -104,7 +104,7 @@
         "name": "吉大正元",
         "theme": "抗量子密码",
         "role": "龙头",
-        "selection_scans": 58
+        "selection_scans": 112
       },
       "603232": {
         "first_selected_at": "2026-12-04T09:50:43.206684+08:00",
@@ -112,31 +112,31 @@
         "name": "格尔软件",
         "theme": "抗量子密码",
         "role": "二龙头",
-        "selection_scans": 58
+        "selection_scans": 112
       }
     }
   },
-  "saved_at": "2026-12-04T09:56:05.203073+08:00",
+  "saved_at": "2026-12-04T10:01:10.712072+08:00",
   "equity": 200000,
-  "valuation_at": "2026-12-04T09:56:05.203073+08:00",
+  "valuation_at": "2026-12-04T10:01:10.712072+08:00",
   "health": {
-    "cycles": 486,
+    "cycles": 540,
     "pool_errors": 12,
     "quote_errors": 0,
     "fills": 0,
     "first_cycle": "2026-12-04T09:15:00.880729+08:00",
-    "last_cycle": "2026-12-04T09:56:05.203073+08:00",
+    "last_cycle": "2026-12-04T10:01:10.712072+08:00",
     "entry_coverage_start": "2026-12-04T09:30:01.459171+08:00",
     "opening_delay_seconds": 1.459171,
     "pool_ok": true,
     "quote_error": null
   },
-  "last_pool_size": 31,
+  "last_pool_size": 32,
   "last_valid_gate": {
     "allowed": true,
-    "index_pct": 0.0468990509663314,
-    "index_time": "2026-12-04T09:55:00+08:00",
-    "checked_at": "2026-12-04T09:56:05.203073+08:00",
+    "index_pct": 0.07403516143853484,
+    "index_time": "2026-12-04T10:00:00+08:00",
+    "checked_at": "2026-12-04T10:01:10.712072+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
     "reason": "连板指数开仓门槛满足",
