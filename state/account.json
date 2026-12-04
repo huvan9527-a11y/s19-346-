@@ -2,7 +2,7 @@
   "cash": 200000,
   "positions": {},
   "last_scan_date": "2026-12-04",
-  "last_scan_time": "09:50:54",
+  "last_scan_time": "09:51:00",
   "pool_date": "2026-12-04",
   "pool_seen_nonempty": true,
   "valuation_stale_codes": [],
@@ -10,7 +10,7 @@
     "allowed": false,
     "index_pct": -0.023380772451220277,
     "index_time": "2026-12-04T09:50:00+08:00",
-    "checked_at": "2026-12-04T09:50:54.541599+08:00",
+    "checked_at": "2026-12-04T09:51:00.178887+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
     "reason": "883958当日涨幅不大于0%",
@@ -75,12 +75,13 @@
       "key": "2026-12-04|603232|UNFILLED",
       "title": "S19 已封板/未成交｜格尔软件",
       "body": "2026-12-04T09:50:43.206684+08:00\n603232 格尔软件｜抗量子密码｜二龙头\n题材封板4只；连板4\n模拟仓门槛：禁止模拟新开仓；883958涨幅 -0.02%。883958当日涨幅不大于0%。原选股信号仍有效，不代表成交。\n指数行情时间：2026-12-04T09:50:00+08:00；这是当时读数，不是收盘值。\n候选来自当日实时池；提醒不等于模拟买入。\n扫描证据：47204124297-1:991\n\n记录编号：2026-12-04|603232|UNFILLED",
-      "status": "pending",
+      "status": "sent",
       "created_at": "2026-12-04T09:50:43.206684+08:00",
       "expires_at": "2026-12-04T09:52:43.206684+08:00",
-      "attempts": 0,
+      "attempts": 1,
       "next_attempt": "2026-12-04T09:50:43.206684+08:00",
-      "live_signal": true
+      "live_signal": true,
+      "sent_at": "2026-12-04T09:51:00.178887+08:00"
     }
   },
   "fill_ids": [],
@@ -95,7 +96,7 @@
         "name": "神州信息",
         "theme": "量子科技",
         "role": "龙头",
-        "selection_scans": 3
+        "selection_scans": 4
       },
       "003029": {
         "first_selected_at": "2026-12-04T09:50:43.206684+08:00",
@@ -103,7 +104,7 @@
         "name": "吉大正元",
         "theme": "抗量子密码",
         "role": "龙头",
-        "selection_scans": 3
+        "selection_scans": 4
       },
       "603232": {
         "first_selected_at": "2026-12-04T09:50:43.206684+08:00",
@@ -111,20 +112,20 @@
         "name": "格尔软件",
         "theme": "抗量子密码",
         "role": "二龙头",
-        "selection_scans": 3
+        "selection_scans": 4
       }
     }
   },
-  "saved_at": "2026-12-04T09:50:54.541599+08:00",
+  "saved_at": "2026-12-04T09:51:00.178887+08:00",
   "equity": 200000,
-  "valuation_at": "2026-12-04T09:50:54.541599+08:00",
+  "valuation_at": "2026-12-04T09:51:00.178887+08:00",
   "health": {
-    "cycles": 431,
+    "cycles": 432,
     "pool_errors": 12,
     "quote_errors": 0,
     "fills": 0,
     "first_cycle": "2026-12-04T09:15:00.880729+08:00",
-    "last_cycle": "2026-12-04T09:50:54.541599+08:00",
+    "last_cycle": "2026-12-04T09:51:00.178887+08:00",
     "entry_coverage_start": "2026-12-04T09:30:01.459171+08:00",
     "opening_delay_seconds": 1.459171,
     "pool_ok": true,
@@ -135,7 +136,7 @@
     "allowed": false,
     "index_pct": -0.023380772451220277,
     "index_time": "2026-12-04T09:50:00+08:00",
-    "checked_at": "2026-12-04T09:50:54.541599+08:00",
+    "checked_at": "2026-12-04T09:51:00.178887+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
     "reason": "883958当日涨幅不大于0%",
