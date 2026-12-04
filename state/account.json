@@ -2,15 +2,15 @@
   "cash": 200000,
   "positions": {},
   "last_scan_date": "2026-12-04",
-  "last_scan_time": "10:21:16",
+  "last_scan_time": "10:26:21",
   "pool_date": "2026-12-04",
   "pool_seen_nonempty": true,
   "valuation_stale_codes": [],
   "market_gate": {
     "allowed": true,
-    "index_pct": 0.8031776608217633,
-    "index_time": "2026-12-04T10:20:00+08:00",
-    "checked_at": "2026-12-04T10:21:16.308171+08:00",
+    "index_pct": 0.6590570810905083,
+    "index_time": "2026-12-04T10:26:00+08:00",
+    "checked_at": "2026-12-04T10:26:21.942133+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
     "reason": "连板指数开仓门槛满足",
@@ -96,7 +96,7 @@
         "name": "神州信息",
         "theme": "量子科技",
         "role": "龙头",
-        "selection_scans": 318
+        "selection_scans": 372
       },
       "003029": {
         "first_selected_at": "2026-12-04T09:50:43.206684+08:00",
@@ -116,16 +116,16 @@
       }
     }
   },
-  "saved_at": "2026-12-04T10:21:16.308171+08:00",
+  "saved_at": "2026-12-04T10:26:21.942133+08:00",
   "equity": 200000,
-  "valuation_at": "2026-12-04T10:21:16.308171+08:00",
+  "valuation_at": "2026-12-04T10:26:21.942133+08:00",
   "health": {
-    "cycles": 754,
+    "cycles": 808,
     "pool_errors": 20,
     "quote_errors": 0,
     "fills": 0,
     "first_cycle": "2026-12-04T09:15:00.880729+08:00",
-    "last_cycle": "2026-12-04T10:21:16.308171+08:00",
+    "last_cycle": "2026-12-04T10:26:21.942133+08:00",
     "entry_coverage_start": "2026-12-04T09:30:01.459171+08:00",
     "opening_delay_seconds": 1.459171,
     "pool_ok": true,
@@ -134,9 +134,9 @@
   "last_pool_size": 32,
   "last_valid_gate": {
     "allowed": true,
-    "index_pct": 0.8031776608217633,
-    "index_time": "2026-12-04T10:20:00+08:00",
-    "checked_at": "2026-12-04T10:21:16.308171+08:00",
+    "index_pct": 0.6590570810905083,
+    "index_time": "2026-12-04T10:26:00+08:00",
+    "checked_at": "2026-12-04T10:26:21.942133+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
     "reason": "连板指数开仓门槛满足",
