@@ -2,18 +2,18 @@
   "cash": 200000,
   "positions": {},
   "last_scan_date": "2026-12-04",
-  "last_scan_time": "09:51:00",
+  "last_scan_time": "09:56:05",
   "pool_date": "2026-12-04",
   "pool_seen_nonempty": true,
   "valuation_stale_codes": [],
   "market_gate": {
-    "allowed": false,
-    "index_pct": -0.023380772451220277,
-    "index_time": "2026-12-04T09:50:00+08:00",
-    "checked_at": "2026-12-04T09:51:00.178887+08:00",
+    "allowed": true,
+    "index_pct": 0.0468990509663314,
+    "index_time": "2026-12-04T09:55:00+08:00",
+    "checked_at": "2026-12-04T09:56:05.203073+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
-    "reason": "883958当日涨幅不大于0%",
+    "reason": "连板指数开仓门槛满足",
     "date": "2026-12-04"
   },
   "migration": {
@@ -96,7 +96,7 @@
         "name": "神州信息",
         "theme": "量子科技",
         "role": "龙头",
-        "selection_scans": 4
+        "selection_scans": 58
       },
       "003029": {
         "first_selected_at": "2026-12-04T09:50:43.206684+08:00",
@@ -104,7 +104,7 @@
         "name": "吉大正元",
         "theme": "抗量子密码",
         "role": "龙头",
-        "selection_scans": 4
+        "selection_scans": 58
       },
       "603232": {
         "first_selected_at": "2026-12-04T09:50:43.206684+08:00",
@@ -112,34 +112,34 @@
         "name": "格尔软件",
         "theme": "抗量子密码",
         "role": "二龙头",
-        "selection_scans": 4
+        "selection_scans": 58
       }
     }
   },
-  "saved_at": "2026-12-04T09:51:00.178887+08:00",
+  "saved_at": "2026-12-04T09:56:05.203073+08:00",
   "equity": 200000,
-  "valuation_at": "2026-12-04T09:51:00.178887+08:00",
+  "valuation_at": "2026-12-04T09:56:05.203073+08:00",
   "health": {
-    "cycles": 432,
+    "cycles": 486,
     "pool_errors": 12,
     "quote_errors": 0,
     "fills": 0,
     "first_cycle": "2026-12-04T09:15:00.880729+08:00",
-    "last_cycle": "2026-12-04T09:51:00.178887+08:00",
+    "last_cycle": "2026-12-04T09:56:05.203073+08:00",
     "entry_coverage_start": "2026-12-04T09:30:01.459171+08:00",
     "opening_delay_seconds": 1.459171,
     "pool_ok": true,
     "quote_error": null
   },
-  "last_pool_size": 28,
+  "last_pool_size": 31,
   "last_valid_gate": {
-    "allowed": false,
-    "index_pct": -0.023380772451220277,
-    "index_time": "2026-12-04T09:50:00+08:00",
-    "checked_at": "2026-12-04T09:51:00.178887+08:00",
+    "allowed": true,
+    "index_pct": 0.0468990509663314,
+    "index_time": "2026-12-04T09:55:00+08:00",
+    "checked_at": "2026-12-04T09:56:05.203073+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
-    "reason": "883958当日涨幅不大于0%",
+    "reason": "连板指数开仓门槛满足",
     "date": "2026-12-04"
   },
   "morning_completed_at": "2026-11-30T11:31:04.035708+08:00",
