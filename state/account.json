@@ -87,7 +87,7 @@
   "fill_ids": [],
   "schema": "s19-session-v2",
   "engine_day": "2026-12-04",
-  "phase": "morning",
+  "phase": "afternoon",
   "day_activity": {
     "2026-12-04": {
       "000555": {
@@ -116,7 +116,7 @@
       }
     }
   },
-  "saved_at": "2026-12-04T11:06:27.808442+08:00",
+  "saved_at": "2026-12-04T12:55:07.745241+08:00",
   "equity": 200000,
   "valuation_at": "2026-12-04T11:06:27.808442+08:00",
   "health": {
