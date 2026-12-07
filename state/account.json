@@ -1,20 +1,20 @@
 {
   "cash": 200000,
   "positions": {},
-  "last_scan_date": "2026-12-04",
-  "last_scan_time": "15:00:56",
-  "pool_date": "2026-12-04",
+  "last_scan_date": "2026-12-07",
+  "last_scan_time": "10:54:48",
+  "pool_date": "2026-12-07",
   "pool_seen_nonempty": true,
   "valuation_stale_codes": [],
   "market_gate": {
-    "allowed": false,
-    "index_pct": null,
-    "index_time": null,
-    "checked_at": "2026-12-04T15:00:56.588525+08:00",
+    "allowed": true,
+    "index_pct": 3.9415882786872913,
+    "index_time": "2026-12-07T10:54:00+08:00",
+    "checked_at": "2026-12-07T10:54:48.727726+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
-    "reason": "883958涨幅不可用/过期",
-    "date": "2026-12-04"
+    "reason": "连板指数开仓门槛满足",
+    "date": "2026-12-07"
   },
   "migration": {
     "date": "2026-10-24",
@@ -82,12 +82,36 @@
       "next_attempt": "2026-12-04T09:50:43.206684+08:00",
       "live_signal": true,
       "sent_at": "2026-12-04T09:51:00.178887+08:00"
+    },
+    "2026-12-07|000555|UNFILLED": {
+      "key": "2026-12-07|000555|UNFILLED",
+      "title": "S19 已封板/未成交｜神州信息",
+      "body": "2026-12-07T10:54:37.416754+08:00\n000555 神州信息｜量子科技｜龙头\n题材封板4只；连板3\n模拟仓门槛：允许模拟开仓；883958涨幅 +3.94%。连板指数开仓门槛满足。原选股信号仍有效，不代表成交。\n指数行情时间：2026-12-07T10:54:00+08:00；这是当时读数，不是收盘值。\n候选来自当日实时池；提醒不等于模拟买入。\n扫描证据：47738687398-1:8\n\n记录编号：2026-12-07|000555|UNFILLED",
+      "status": "sent",
+      "created_at": "2026-12-07T10:54:37.416754+08:00",
+      "expires_at": "2026-12-07T10:56:37.416754+08:00",
+      "attempts": 1,
+      "next_attempt": "2026-12-07T10:54:37.416754+08:00",
+      "live_signal": true,
+      "sent_at": "2026-12-07T10:54:43.074342+08:00"
+    },
+    "2026-12-07|002076|UNFILLED": {
+      "key": "2026-12-07|002076|UNFILLED",
+      "title": "S19 已封板/未成交｜星光股份",
+      "body": "2026-12-07T10:54:37.416754+08:00\n002076 星光股份｜量子科技｜二龙头\n题材封板4只；连板3\n模拟仓门槛：允许模拟开仓；883958涨幅 +3.94%。连板指数开仓门槛满足。原选股信号仍有效，不代表成交。\n指数行情时间：2026-12-07T10:54:00+08:00；这是当时读数，不是收盘值。\n候选来自当日实时池；提醒不等于模拟买入。\n扫描证据：47738687398-1:8\n\n记录编号：2026-12-07|002076|UNFILLED",
+      "status": "sent",
+      "created_at": "2026-12-07T10:54:37.416754+08:00",
+      "expires_at": "2026-12-07T10:56:37.416754+08:00",
+      "attempts": 1,
+      "next_attempt": "2026-12-07T10:54:37.416754+08:00",
+      "live_signal": true,
+      "sent_at": "2026-12-07T10:54:48.727726+08:00"
     }
   },
   "fill_ids": [],
   "schema": "s19-session-v2",
-  "engine_day": "2026-12-04",
-  "phase": "afternoon",
+  "engine_day": "2026-12-07",
+  "phase": "morning",
   "day_activity": {
     "2026-12-04": {
       "000555": {
@@ -114,32 +138,51 @@
         "role": "二龙头",
         "selection_scans": 193
       }
+    },
+    "2026-12-07": {
+      "000555": {
+        "first_selected_at": "2026-12-07T10:54:37.416754+08:00",
+        "first_evidence": "47738687398-1:8",
+        "name": "神州信息",
+        "theme": "量子科技",
+        "role": "龙头",
+        "selection_scans": 3
+      },
+      "002076": {
+        "first_selected_at": "2026-12-07T10:54:37.416754+08:00",
+        "first_evidence": "47738687398-1:8",
+        "name": "星光股份",
+        "theme": "量子科技",
+        "role": "二龙头",
+        "selection_scans": 3
+      }
     }
   },
-  "saved_at": "2026-12-04T15:01:01.590610+08:00",
+  "saved_at": "2026-12-07T10:54:48.727726+08:00",
   "equity": 200000,
-  "valuation_at": "2026-12-04T15:00:56.588525+08:00",
+  "valuation_at": "2026-12-07T10:54:48.727726+08:00",
   "health": {
-    "cycles": 1510,
+    "cycles": 4,
     "pool_errors": 0,
     "quote_errors": 0,
     "fills": 0,
-    "first_cycle": "2026-12-04T12:55:07.749502+08:00",
-    "last_cycle": "2026-12-04T15:00:56.588525+08:00",
-    "entry_coverage_start": null,
-    "pool_ok": false,
+    "first_cycle": "2026-12-07T10:54:30.606719+08:00",
+    "last_cycle": "2026-12-07T10:54:48.727726+08:00",
+    "entry_coverage_start": "2026-12-07T10:54:37.416754+08:00",
+    "opening_delay_seconds": 5077.416754,
+    "pool_ok": true,
     "quote_error": null
   },
-  "last_pool_size": 23,
+  "last_pool_size": 48,
   "last_valid_gate": {
     "allowed": true,
-    "index_pct": 0.5294078291875115,
-    "index_time": "2026-12-04T14:59:00+08:00",
-    "checked_at": "2026-12-04T15:00:26.573746+08:00",
+    "index_pct": 3.9415882786872913,
+    "index_time": "2026-12-07T10:54:00+08:00",
+    "checked_at": "2026-12-07T10:54:48.727726+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
     "reason": "连板指数开仓门槛满足",
-    "date": "2026-12-04"
+    "date": "2026-12-07"
   },
   "morning_completed_at": "2026-11-30T11:31:04.035708+08:00",
   "session_finished_at": "2026-12-04T15:01:01.590610+08:00",

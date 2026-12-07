@@ -1,25 +1,25 @@
 {
   "schema": "s19-session-v2",
-  "saved_at": "2026-12-04T15:01:01.590610+08:00",
-  "run_id": "47257128762-1",
-  "final": true,
+  "saved_at": "2026-12-07T10:54:48.727726+08:00",
+  "run_id": "47738687398-1",
+  "final": false,
   "account": {
     "cash": 200000,
     "positions": {},
-    "last_scan_date": "2026-12-04",
-    "last_scan_time": "15:00:56",
-    "pool_date": "2026-12-04",
+    "last_scan_date": "2026-12-07",
+    "last_scan_time": "10:54:48",
+    "pool_date": "2026-12-07",
     "pool_seen_nonempty": true,
     "valuation_stale_codes": [],
     "market_gate": {
-      "allowed": false,
-      "index_pct": null,
-      "index_time": null,
-      "checked_at": "2026-12-04T15:00:56.588525+08:00",
+      "allowed": true,
+      "index_pct": 3.9415882786872913,
+      "index_time": "2026-12-07T10:54:00+08:00",
+      "checked_at": "2026-12-07T10:54:48.727726+08:00",
       "opening_limit_down": null,
       "opening_limit_down_required": false,
-      "reason": "883958涨幅不可用/过期",
-      "date": "2026-12-04"
+      "reason": "连板指数开仓门槛满足",
+      "date": "2026-12-07"
     },
     "migration": {
       "date": "2026-10-24",
@@ -87,12 +87,36 @@
         "next_attempt": "2026-12-04T09:50:43.206684+08:00",
         "live_signal": true,
         "sent_at": "2026-12-04T09:51:00.178887+08:00"
+      },
+      "2026-12-07|000555|UNFILLED": {
+        "key": "2026-12-07|000555|UNFILLED",
+        "title": "S19 已封板/未成交｜神州信息",
+        "body": "2026-12-07T10:54:37.416754+08:00\n000555 神州信息｜量子科技｜龙头\n题材封板4只；连板3\n模拟仓门槛：允许模拟开仓；883958涨幅 +3.94%。连板指数开仓门槛满足。原选股信号仍有效，不代表成交。\n指数行情时间：2026-12-07T10:54:00+08:00；这是当时读数，不是收盘值。\n候选来自当日实时池；提醒不等于模拟买入。\n扫描证据：47738687398-1:8\n\n记录编号：2026-12-07|000555|UNFILLED",
+        "status": "sent",
+        "created_at": "2026-12-07T10:54:37.416754+08:00",
+        "expires_at": "2026-12-07T10:56:37.416754+08:00",
+        "attempts": 1,
+        "next_attempt": "2026-12-07T10:54:37.416754+08:00",
+        "live_signal": true,
+        "sent_at": "2026-12-07T10:54:43.074342+08:00"
+      },
+      "2026-12-07|002076|UNFILLED": {
+        "key": "2026-12-07|002076|UNFILLED",
+        "title": "S19 已封板/未成交｜星光股份",
+        "body": "2026-12-07T10:54:37.416754+08:00\n002076 星光股份｜量子科技｜二龙头\n题材封板4只；连板3\n模拟仓门槛：允许模拟开仓；883958涨幅 +3.94%。连板指数开仓门槛满足。原选股信号仍有效，不代表成交。\n指数行情时间：2026-12-07T10:54:00+08:00；这是当时读数，不是收盘值。\n候选来自当日实时池；提醒不等于模拟买入。\n扫描证据：47738687398-1:8\n\n记录编号：2026-12-07|002076|UNFILLED",
+        "status": "sent",
+        "created_at": "2026-12-07T10:54:37.416754+08:00",
+        "expires_at": "2026-12-07T10:56:37.416754+08:00",
+        "attempts": 1,
+        "next_attempt": "2026-12-07T10:54:37.416754+08:00",
+        "live_signal": true,
+        "sent_at": "2026-12-07T10:54:48.727726+08:00"
       }
     },
     "fill_ids": [],
     "schema": "s19-session-v2",
-    "engine_day": "2026-12-04",
-    "phase": "afternoon",
+    "engine_day": "2026-12-07",
+    "phase": "morning",
     "day_activity": {
       "2026-12-04": {
         "000555": {
@@ -119,32 +143,51 @@
           "role": "二龙头",
           "selection_scans": 193
         }
+      },
+      "2026-12-07": {
+        "000555": {
+          "first_selected_at": "2026-12-07T10:54:37.416754+08:00",
+          "first_evidence": "47738687398-1:8",
+          "name": "神州信息",
+          "theme": "量子科技",
+          "role": "龙头",
+          "selection_scans": 3
+        },
+        "002076": {
+          "first_selected_at": "2026-12-07T10:54:37.416754+08:00",
+          "first_evidence": "47738687398-1:8",
+          "name": "星光股份",
+          "theme": "量子科技",
+          "role": "二龙头",
+          "selection_scans": 3
+        }
       }
     },
-    "saved_at": "2026-12-04T15:01:01.590610+08:00",
+    "saved_at": "2026-12-07T10:54:48.727726+08:00",
     "equity": 200000,
-    "valuation_at": "2026-12-04T15:00:56.588525+08:00",
+    "valuation_at": "2026-12-07T10:54:48.727726+08:00",
     "health": {
-      "cycles": 1510,
+      "cycles": 4,
       "pool_errors": 0,
       "quote_errors": 0,
       "fills": 0,
-      "first_cycle": "2026-12-04T12:55:07.749502+08:00",
-      "last_cycle": "2026-12-04T15:00:56.588525+08:00",
-      "entry_coverage_start": null,
-      "pool_ok": false,
+      "first_cycle": "2026-12-07T10:54:30.606719+08:00",
+      "last_cycle": "2026-12-07T10:54:48.727726+08:00",
+      "entry_coverage_start": "2026-12-07T10:54:37.416754+08:00",
+      "opening_delay_seconds": 5077.416754,
+      "pool_ok": true,
       "quote_error": null
     },
-    "last_pool_size": 23,
+    "last_pool_size": 48,
     "last_valid_gate": {
       "allowed": true,
-      "index_pct": 0.5294078291875115,
-      "index_time": "2026-12-04T14:59:00+08:00",
-      "checked_at": "2026-12-04T15:00:26.573746+08:00",
+      "index_pct": 3.9415882786872913,
+      "index_time": "2026-12-07T10:54:00+08:00",
+      "checked_at": "2026-12-07T10:54:48.727726+08:00",
       "opening_limit_down": null,
       "opening_limit_down_required": false,
       "reason": "连板指数开仓门槛满足",
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     },
     "morning_completed_at": "2026-11-30T11:31:04.035708+08:00",
     "session_finished_at": "2026-12-04T15:01:01.590610+08:00",
@@ -387,137 +430,12 @@
       }
     }
   },
-  "report": "# S19 统一实时模拟仓\n\n- 更新时间：2026-12-04T15:01:01.590610+08:00\n- 候选口径：当日实时涨停池；推送与模拟仓共享本轮候选和行情证据。\n- 现金：200000.00；总权益：200000.00；持仓：0；待确认意向：0。\n- 估值状态：有效\n- 模拟仓门槛：禁止模拟新开仓；883958涨幅 不可用。883958涨幅不可用/过期。原选股信号仍有效，不代表成交。\n指数行情时间：None；这是当时读数，不是收盘值。\n- 开盘跌停家数限制：当前未启用，保持本次修复前实际执行口径。\n- 通知：启用；成功5，待重试0，已过期0。\n- 运行覆盖与错误：`{\"cycles\": 1510, \"entry_coverage_start\": null, \"fills\": 0, \"first_cycle\": \"2026-12-04T12:55:07.749502+08:00\", \"last_cycle\": \"2026-12-04T15:00:56.588525+08:00\", \"pool_errors\": 0, \"quote_errors\": 0}`\n\n## 本轮候选\n\n- 无；需结合上面的数据状态判断，不能把数据失败当成无信号。\n\n## 今日首次候选与模拟执行\n\n| 股票 | 首次入选 | 题材/角色 | 模拟成交 | 最近状态/原因 |\n|---|---|---|---|---|\n| 000555 神州信息 | 2026-12-04T09:50:43.206684+08:00 | 量子科技/龙头 | 无 | 观察/ |\n| 003029 吉大正元 | 2026-12-04T09:50:43.206684+08:00 | 抗量子密码/龙头 | 无 | 观察/ |\n| 603232 格尔软件 | 2026-12-04T09:50:43.206684+08:00 | 抗量子密码/二龙头 | 无 | 观察/ |\n\n- 分时段覆盖：`{\"2026-10-27\": {\"morning\": {\"cycles\": 1514, \"entry_coverage_start\": \"2026-10-27T09:30:04.610782+08:00\", \"fills\": 0, \"first_cycle\": \"2026-10-27T09:15:04.051590+08:00\", \"last_cycle\": \"2026-10-27T11:30:56.228960+08:00\", \"opening_delay_seconds\": 4.610782, \"pool_errors\": 7, \"quote_errors\": 0}}, \"2026-10-28\": {\"morning\": {\"cycles\": 1557, \"entry_coverage_start\": \"2026-10-28T09:30:04.216942+08:00\", \"fills\": 0, \"first_cycle\": \"2026-10-28T09:15:08.736638+08:00\", \"last_cycle\": \"2026-10-28T11:30:59.014357+08:00\", \"opening_delay_seconds\": 4.216942, \"pool_errors\": 268, \"quote_errors\": 0}}, \"2026-10-29\": {\"morning\": {\"cycles\": 1484, \"entry_coverage_start\": \"2026-10-29T09:30:04.558455+08:00\", \"fills\": 0, \"first_cycle\": \"2026-10-29T09:17:09.113529+08:00\", \"last_cycle\": \"2026-10-29T11:30:58.234309+08:00\", \"opening_delay_seconds\": 4.558455, \"pool_errors\": 53, \"quote_errors\": 0}}, \"2026-10-30\": {\"morning\": {\"cycles\": 1429, \"entry_coverage_start\": \"2026-10-30T09:30:03.940779+08:00\", \"fills\": 0, \"first_cycle\": \"2026-10-30T09:22:03.630759+08:00\", \"last_cycle\": \"2026-10-30T11:30:57.143008+08:00\", \"opening_delay_seconds\": 3.940779, \"pool_errors\": 15, \"quote_errors\": 0}}, \"2026-11-02\": {\"morning\": {\"cycles\": 1564, \"entry_coverage_start\": \"2026-11-02T09:30:02.116917+08:00\", \"fills\": 0, \"first_cycle\": \"2026-11-02T09:15:01.530877+08:00\", \"last_cycle\": \"2026-11-02T11:30:57.390677+08:00\", \"opening_delay_seconds\": 2.116917, \"pool_errors\": 156, \"quote_errors\": 0}}, \"2026-11-03\": {\"morning\": {\"cycles\": 299, \"entry_coverage_start\": null, \"fills\": 0, \"first_cycle\": \"2026-11-03T11:06:05.888165+08:00\", \"last_cycle\": \"2026-11-03T11:30:56.787839+08:00\", \"pool_errors\": 0, \"quote_errors\": 0}}, \"2026-11-04\": {\"morning\": {\"cycles\": 1211, \"entry_coverage_start\": \"2026-11-04T09:42:05.834269+08:00\", \"fills\": 0, \"first_cycle\": \"2026-11-04T09:41:59.770717+08:00\", \"last_cycle\": \"2026-11-04T11:30:57.168833+08:00\", \"opening_delay_seconds\": 725.834269, \"pool_errors\": 64, \"quote_errors\": 0}}, \"2026-11-05\": {\"morning\": {\"cycles\": 1118, \"entry_coverage_start\": \"2026-11-05T09:50:08.396726+08:00\", \"fills\": 0, \"first_cycle\": \"2026-11-05T09:50:02.044492+08:00\", \"last_cycle\": \"2026-11-05T11:30:55.344521+08:00\", \"opening_delay_seconds\": 1208.396726, \"pool_errors\": 37, \"quote_errors\": 0}}, \"2026-11-06\": {\"morning\": {\"cycles\": 1176, \"entry_coverage_start\": \"2026-11-06T09:50:11.015328+08:00\", \"fills\": 0, \"first_cycle\": \"2026-11-06T09:50:06.008532+08:00\", \"last_cycle\": \"2026-11-06T11:30:56.286337+08:00\", \"opening_delay_seconds\": 1211.015328, \"pool_errors\": 0, \"quote_errors\": 0}}, \"2026-11-09\": {\"morning\": {\"cycles\": 1554, \"entry_coverage_start\": \"2026-11-09T09:30:04.774800+08:00\", \"fills\": 0, \"first_cycle\": \"2026-11-09T09:15:09.215144+08:00\", \"last_cycle\": \"2026-11-09T11:30:57.511256+08:00\", \"opening_delay_seconds\": 4.7748, \"pool_errors\": 328, \"quote_errors\": 0}}, \"2026-11-11\": {\"morning\": {\"cycles\": 1408, \"entry_coverage_start\": \"2026-11-11T09:30:01.077350+08:00\", \"fills\": 0, \"first_cycle\": \"2026-11-11T09:29:31.056143+08:00\", \"last_cycle\": \"2026-11-11T11:30:57.893156+08:00\", \"opening_delay_seconds\": 1.07735, \"pool_errors\": 33, \"quote_errors\": 0}}, \"2026-11-12\": {\"morning\": {\"cycles\": 655, \"entry_coverage_start\": \"2026-11-12T10:33:21.913176+08:00\", \"fills\": 0, \"first_cycle\": \"2026-11-12T10:33:15.807922+08:00\", \"last_cycle\": \"2026-11-12T11:30:58.033179+08:00\", \"opening_delay_seconds\": 3801.913176, \"pool_errors\": 34, \"quote_errors\": 0}}, \"2026-11-13\": {\"morning\": {\"cycles\": 971, \"entry_coverage_start\": \"2026-11-13T10:10:11.093178+08:00\", \"fills\": 0, \"first_cycle\": \"2026-11-13T10:10:06.086544+08:00\", \"last_cycle\": \"2026-11-13T11:30:59.336183+08:00\", \"opening_delay_seconds\": 2411.093178, \"pool_errors\": 0, \"quote_errors\": 0}}, \"2026-11-16\": {\"morning\": {\"cycles\": 1499, \"entry_coverage_start\": \"2026-11-16T09:30:03.881545+08:00\", \"fills\": 0, \"first_cycle\": \"2026-11-16T09:26:03.682743+08:00\", \"last_cycle\": \"2026-11-16T11:30:59.489818+08:00\", \"opening_delay_seconds\": 3.881545, \"pool_errors\": 12, \"quote_errors\": 0}}, \"2026-11-18\": {\"morning\": {\"cycles\": 258, \"entry_coverage_start\": null, \"fills\": 0, \"first_cycle\": \"2026-11-18T11:09:29.566799+08:00\", \"last_cycle\": \"2026-11-18T11:30:55.062770+08:00\", \"pool_errors\": 0, \"quote_errors\": 0}}, \"2026-11-19\": {\"morning\": {\"cycles\": 486, \"entry_coverage_start\": \"2026-11-19T10:50:36.532431+08:00\", \"fills\": 0, \"first_cycle\": \"2026-11-19T10:50:31.525589+08:00\", \"last_cycle\": \"2026-11-19T11:30:57.910837+08:00\", \"opening_delay_seconds\": 4836.532431, \"pool_errors\": 4, \"quote_errors\": 0}}, \"2026-11-20\": {\"morning\": {\"cycles\": 617, \"entry_coverage_start\": \"2026-11-20T10:39:42.543367+08:00\", \"fills\": 0, \"first_cycle\": \"2026-11-20T10:39:37.536001+08:00\", \"last_cycle\": \"2026-11-20T11:30:59.075473+08:00\", \"opening_delay_seconds\": 4182.543367, \"pool_errors\": 4, \"quote_errors\": 0}}, \"2026-11-23\": {\"morning\": {\"cycles\": 1041, \"entry_coverage_start\": \"2026-11-23T09:59:45.456975+08:00\", \"fills\": 0, \"first_cycle\": \"2026-11-23T09:59:40.451268+08:00\", \"last_cycle\": \"2026-11-23T11:30:56.391966+08:00\", \"opening_delay_seconds\": 1785.456975, \"pool_errors\": 58, \"quote_errors\": 0}}, \"2026-11-30\": {\"morning\": {\"cycles\": 386, \"entry_coverage_start\": null, \"fills\": 0, \"first_cycle\": \"2026-11-30T10:58:51.371322+08:00\", \"last_cycle\": \"2026-11-30T11:30:59.034048+08:00\", \"pool_errors\": 0, \"quote_errors\": 0}}, \"2026-12-04\": {\"afternoon\": {\"cycles\": 1510, \"entry_coverage_start\": null, \"fills\": 0, \"first_cycle\": \"2026-12-04T12:55:07.749502+08:00\", \"last_cycle\": \"2026-12-04T15:00:56.588525+08:00\", \"pool_errors\": 0, \"quote_errors\": 0}}}`\n\n## 持仓与待确认意向\n\n```json\n{\"pending_intents\": {}, \"positions\": {}}\n```\n\n> 仅模拟：信号后必须出现源时间严格更新的下一次盘口才能记成交。盘口快照不能证明实盘排队/成交。\n",
+  "report": "# S19 统一实时模拟仓\n\n- 更新时间：2026-12-07T10:54:48.727726+08:00\n- 候选口径：当日实时涨停池；推送与模拟仓共享本轮候选和行情证据。\n- 现金：200000.00；总权益：200000.00；持仓：0；待确认意向：0。\n- 估值状态：有效\n- 模拟仓门槛：允许模拟开仓；883958涨幅 +3.94%。连板指数开仓门槛满足。原选股信号仍有效，不代表成交。\n指数行情时间：2026-12-07T10:54:00+08:00；这是当时读数，不是收盘值。\n- 开盘跌停家数限制：当前未启用，保持本次修复前实际执行口径。\n- 通知：启用；成功7，待重试0，已过期0。\n- 运行覆盖与错误：`{\"cycles\": 4, \"entry_coverage_start\": \"2026-12-07T10:54:37.416754+08:00\", \"fills\": 0, \"first_cycle\": \"2026-12-07T10:54:30.606719+08:00\", \"last_cycle\": \"2026-12-07T10:54:48.727726+08:00\", \"opening_delay_seconds\": 5077.416754, \"pool_errors\": 0, \"quote_errors\": 0}`\n\n## 本轮候选\n\n- 000555 神州信息｜量子科技｜龙头｜题材封板4｜连板3\n- 002076 星光股份｜量子科技｜二龙头｜题材封板4｜连板3\n\n## 今日首次候选与模拟执行\n\n| 股票 | 首次入选 | 题材/角色 | 模拟成交 | 最近状态/原因 |\n|---|---|---|---|---|\n| 000555 神州信息 | 2026-12-07T10:54:37.416754+08:00 | 量子科技/龙头 | 无 | 观察/ |\n| 002076 星光股份 | 2026-12-07T10:54:37.416754+08:00 | 量子科技/二龙头 | 无 | 观察/ |\n\n- 分时段覆盖：`{\"2026-10-27\": {\"morning\": {\"cycles\": 1514, \"entry_coverage_start\": \"2026-10-27T09:30:04.610782+08:00\", \"fills\": 0, \"first_cycle\": \"2026-10-27T09:15:04.051590+08:00\", \"last_cycle\": \"2026-10-27T11:30:56.228960+08:00\", \"opening_delay_seconds\": 4.610782, \"pool_errors\": 7, \"quote_errors\": 0}}, \"2026-10-28\": {\"morning\": {\"cycles\": 1557, \"entry_coverage_start\": \"2026-10-28T09:30:04.216942+08:00\", \"fills\": 0, \"first_cycle\": \"2026-10-28T09:15:08.736638+08:00\", \"last_cycle\": \"2026-10-28T11:30:59.014357+08:00\", \"opening_delay_seconds\": 4.216942, \"pool_errors\": 268, \"quote_errors\": 0}}, \"2026-10-29\": {\"morning\": {\"cycles\": 1484, \"entry_coverage_start\": \"2026-10-29T09:30:04.558455+08:00\", \"fills\": 0, \"first_cycle\": \"2026-10-29T09:17:09.113529+08:00\", \"last_cycle\": \"2026-10-29T11:30:58.234309+08:00\", \"opening_delay_seconds\": 4.558455, \"pool_errors\": 53, \"quote_errors\": 0}}, \"2026-10-30\": {\"morning\": {\"cycles\": 1429, \"entry_coverage_start\": \"2026-10-30T09:30:03.940779+08:00\", \"fills\": 0, \"first_cycle\": \"2026-10-30T09:22:03.630759+08:00\", \"last_cycle\": \"2026-10-30T11:30:57.143008+08:00\", \"opening_delay_seconds\": 3.940779, \"pool_errors\": 15, \"quote_errors\": 0}}, \"2026-11-02\": {\"morning\": {\"cycles\": 1564, \"entry_coverage_start\": \"2026-11-02T09:30:02.116917+08:00\", \"fills\": 0, \"first_cycle\": \"2026-11-02T09:15:01.530877+08:00\", \"last_cycle\": \"2026-11-02T11:30:57.390677+08:00\", \"opening_delay_seconds\": 2.116917, \"pool_errors\": 156, \"quote_errors\": 0}}, \"2026-11-03\": {\"morning\": {\"cycles\": 299, \"entry_coverage_start\": null, \"fills\": 0, \"first_cycle\": \"2026-11-03T11:06:05.888165+08:00\", \"last_cycle\": \"2026-11-03T11:30:56.787839+08:00\", \"pool_errors\": 0, \"quote_errors\": 0}}, \"2026-11-04\": {\"morning\": {\"cycles\": 1211, \"entry_coverage_start\": \"2026-11-04T09:42:05.834269+08:00\", \"fills\": 0, \"first_cycle\": \"2026-11-04T09:41:59.770717+08:00\", \"last_cycle\": \"2026-11-04T11:30:57.168833+08:00\", \"opening_delay_seconds\": 725.834269, \"pool_errors\": 64, \"quote_errors\": 0}}, \"2026-11-05\": {\"morning\": {\"cycles\": 1118, \"entry_coverage_start\": \"2026-11-05T09:50:08.396726+08:00\", \"fills\": 0, \"first_cycle\": \"2026-11-05T09:50:02.044492+08:00\", \"last_cycle\": \"2026-11-05T11:30:55.344521+08:00\", \"opening_delay_seconds\": 1208.396726, \"pool_errors\": 37, \"quote_errors\": 0}}, \"2026-11-06\": {\"morning\": {\"cycles\": 1176, \"entry_coverage_start\": \"2026-11-06T09:50:11.015328+08:00\", \"fills\": 0, \"first_cycle\": \"2026-11-06T09:50:06.008532+08:00\", \"last_cycle\": \"2026-11-06T11:30:56.286337+08:00\", \"opening_delay_seconds\": 1211.015328, \"pool_errors\": 0, \"quote_errors\": 0}}, \"2026-11-09\": {\"morning\": {\"cycles\": 1554, \"entry_coverage_start\": \"2026-11-09T09:30:04.774800+08:00\", \"fills\": 0, \"first_cycle\": \"2026-11-09T09:15:09.215144+08:00\", \"last_cycle\": \"2026-11-09T11:30:57.511256+08:00\", \"opening_delay_seconds\": 4.7748, \"pool_errors\": 328, \"quote_errors\": 0}}, \"2026-11-11\": {\"morning\": {\"cycles\": 1408, \"entry_coverage_start\": \"2026-11-11T09:30:01.077350+08:00\", \"fills\": 0, \"first_cycle\": \"2026-11-11T09:29:31.056143+08:00\", \"last_cycle\": \"2026-11-11T11:30:57.893156+08:00\", \"opening_delay_seconds\": 1.07735, \"pool_errors\": 33, \"quote_errors\": 0}}, \"2026-11-12\": {\"morning\": {\"cycles\": 655, \"entry_coverage_start\": \"2026-11-12T10:33:21.913176+08:00\", \"fills\": 0, \"first_cycle\": \"2026-11-12T10:33:15.807922+08:00\", \"last_cycle\": \"2026-11-12T11:30:58.033179+08:00\", \"opening_delay_seconds\": 3801.913176, \"pool_errors\": 34, \"quote_errors\": 0}}, \"2026-11-13\": {\"morning\": {\"cycles\": 971, \"entry_coverage_start\": \"2026-11-13T10:10:11.093178+08:00\", \"fills\": 0, \"first_cycle\": \"2026-11-13T10:10:06.086544+08:00\", \"last_cycle\": \"2026-11-13T11:30:59.336183+08:00\", \"opening_delay_seconds\": 2411.093178, \"pool_errors\": 0, \"quote_errors\": 0}}, \"2026-11-16\": {\"morning\": {\"cycles\": 1499, \"entry_coverage_start\": \"2026-11-16T09:30:03.881545+08:00\", \"fills\": 0, \"first_cycle\": \"2026-11-16T09:26:03.682743+08:00\", \"last_cycle\": \"2026-11-16T11:30:59.489818+08:00\", \"opening_delay_seconds\": 3.881545, \"pool_errors\": 12, \"quote_errors\": 0}}, \"2026-11-18\": {\"morning\": {\"cycles\": 258, \"entry_coverage_start\": null, \"fills\": 0, \"first_cycle\": \"2026-11-18T11:09:29.566799+08:00\", \"last_cycle\": \"2026-11-18T11:30:55.062770+08:00\", \"pool_errors\": 0, \"quote_errors\": 0}}, \"2026-11-19\": {\"morning\": {\"cycles\": 486, \"entry_coverage_start\": \"2026-11-19T10:50:36.532431+08:00\", \"fills\": 0, \"first_cycle\": \"2026-11-19T10:50:31.525589+08:00\", \"last_cycle\": \"2026-11-19T11:30:57.910837+08:00\", \"opening_delay_seconds\": 4836.532431, \"pool_errors\": 4, \"quote_errors\": 0}}, \"2026-11-20\": {\"morning\": {\"cycles\": 617, \"entry_coverage_start\": \"2026-11-20T10:39:42.543367+08:00\", \"fills\": 0, \"first_cycle\": \"2026-11-20T10:39:37.536001+08:00\", \"last_cycle\": \"2026-11-20T11:30:59.075473+08:00\", \"opening_delay_seconds\": 4182.543367, \"pool_errors\": 4, \"quote_errors\": 0}}, \"2026-11-23\": {\"morning\": {\"cycles\": 1041, \"entry_coverage_start\": \"2026-11-23T09:59:45.456975+08:00\", \"fills\": 0, \"first_cycle\": \"2026-11-23T09:59:40.451268+08:00\", \"last_cycle\": \"2026-11-23T11:30:56.391966+08:00\", \"opening_delay_seconds\": 1785.456975, \"pool_errors\": 58, \"quote_errors\": 0}}, \"2026-11-30\": {\"morning\": {\"cycles\": 386, \"entry_coverage_start\": null, \"fills\": 0, \"first_cycle\": \"2026-11-30T10:58:51.371322+08:00\", \"last_cycle\": \"2026-11-30T11:30:59.034048+08:00\", \"pool_errors\": 0, \"quote_errors\": 0}}, \"2026-12-04\": {\"afternoon\": {\"cycles\": 1510, \"entry_coverage_start\": null, \"fills\": 0, \"first_cycle\": \"2026-12-04T12:55:07.749502+08:00\", \"last_cycle\": \"2026-12-04T15:00:56.588525+08:00\", \"pool_errors\": 0, \"quote_errors\": 0}}}`\n\n## 持仓与待确认意向\n\n```json\n{\"pending_intents\": {}, \"positions\": {}}\n```\n\n> 仅模拟：信号后必须出现源时间严格更新的下一次盘口才能记成交。盘口快照不能证明实盘排队/成交。\n",
   "journal": [
     {
-      "path": "logs/sessions/2026-12-04/1255-47257128762-1.jsonl",
-      "size": 52123,
-      "sha256": "480be588d8a3c90b15e1d979d1da48077c679a112b75928a2b0aa5560cb39b45"
-    },
-    {
-      "path": "logs/sessions/2026-12-04/1300-47257128762-1.jsonl",
-      "size": 55330,
-      "sha256": "9714855f1dd1941fc7327e5eaca844cb1c08c4f2dc3828c147453a9fc17f8f82"
-    },
-    {
-      "path": "logs/sessions/2026-12-04/1305-47257128762-1.jsonl",
-      "size": 56689,
-      "sha256": "ddb3cf94ffdf90fa11ae54650c1297aba653afa3564a3ec9b8b1507a137b6d46"
-    },
-    {
-      "path": "logs/sessions/2026-12-04/1310-47257128762-1.jsonl",
-      "size": 56195,
-      "sha256": "96b06c35a516162c01294bd904e8954024db1ace49837194d4e6f34798e57960"
-    },
-    {
-      "path": "logs/sessions/2026-12-04/1315-47257128762-1.jsonl",
-      "size": 55580,
-      "sha256": "a5bea7d5ddbb8df30562cd67c1eaab3a31ed3ce02322f4f77b57dce37c3b3ce4"
-    },
-    {
-      "path": "logs/sessions/2026-12-04/1320-47257128762-1.jsonl",
-      "size": 56645,
-      "sha256": "3dec3ceaad82c9f03c89c56c0ceed76d77c95e749c3ac97ad7080edf222e84f4"
-    },
-    {
-      "path": "logs/sessions/2026-12-04/1325-47257128762-1.jsonl",
-      "size": 56712,
-      "sha256": "7ed899d2187ef64fab46b72a0521007972a9bca75690dbbd5fe23389ad4b443c"
-    },
-    {
-      "path": "logs/sessions/2026-12-04/1330-47257128762-1.jsonl",
-      "size": 57189,
-      "sha256": "5ef4dc21d82d8aa44c87c326cc9d7a9d55bdf4b91080d7d9402b8cf6cdd88aff"
-    },
-    {
-      "path": "logs/sessions/2026-12-04/1335-47257128762-1.jsonl",
-      "size": 57517,
-      "sha256": "dd9d88e5ea78ed00d6624b549782b9d5857ac3ed87907c097f296fdd69f1299c"
-    },
-    {
-      "path": "logs/sessions/2026-12-04/1340-47257128762-1.jsonl",
-      "size": 55871,
-      "sha256": "ce9c58424beb8cdbd202c424789f58947ab527f16d4cc50b4d18672b776e566b"
-    },
-    {
-      "path": "logs/sessions/2026-12-04/1345-47257128762-1.jsonl",
-      "size": 56336,
-      "sha256": "76d831a661277e8872aa9e7685e13431438278e110ad72015ce3454e129a9af8"
-    },
-    {
-      "path": "logs/sessions/2026-12-04/1350-47257128762-1.jsonl",
-      "size": 56241,
-      "sha256": "7b361440dff71ced649f1909108e075b7d6bf972c5b7d45e8fcbd560513ec663"
-    },
-    {
-      "path": "logs/sessions/2026-12-04/1355-47257128762-1.jsonl",
-      "size": 55574,
-      "sha256": "a357fd94b3fd4a07fa60e56de06deae368a59a5fa9582a737267d78b355412cd"
-    },
-    {
-      "path": "logs/sessions/2026-12-04/1400-47257128762-1.jsonl",
-      "size": 55850,
-      "sha256": "39ee7cc89e55ba0f28294ba0edf4f784d34395165c777dd906ca9b31a8e49e10"
-    },
-    {
-      "path": "logs/sessions/2026-12-04/1405-47257128762-1.jsonl",
-      "size": 55388,
-      "sha256": "7023d505a2182ed7a41c56eb73b009a500b92a5c5f5eb3eb094578c94aa07edf"
-    },
-    {
-      "path": "logs/sessions/2026-12-04/1410-47257128762-1.jsonl",
-      "size": 57272,
-      "sha256": "830a5de6fea8e19e7546254b151806392f178fe86ae842e113744e9112c4c451"
-    },
-    {
-      "path": "logs/sessions/2026-12-04/1415-47257128762-1.jsonl",
-      "size": 56968,
-      "sha256": "19ca3a95628337c0ad090edde43295a20c28c0ac470a67e5bd926bc4f5946da3"
-    },
-    {
-      "path": "logs/sessions/2026-12-04/1420-47257128762-1.jsonl",
-      "size": 56765,
-      "sha256": "eefb98352cebaac852ad6f73b0f6585772acaa57ef459e1100747844636fdf71"
-    },
-    {
-      "path": "logs/sessions/2026-12-04/1425-47257128762-1.jsonl",
-      "size": 56735,
-      "sha256": "136c44f70c0ceec3bb465a53ef6f16b0482b9862ac448ad5bdbad0c3e646ba2a"
-    },
-    {
-      "path": "logs/sessions/2026-12-04/1430-47257128762-1.jsonl",
-      "size": 55790,
-      "sha256": "f1658a664c7cb91c1dffc8d6edf73026d3b20ccd385ffd02537d3b91212554cd"
-    },
-    {
-      "path": "logs/sessions/2026-12-04/1435-47257128762-1.jsonl",
-      "size": 57409,
-      "sha256": "e0326f3d9e40b4ca9ab794850f22580df4530ce2dd7c137ff0f550b879bc4dc0"
-    },
-    {
-      "path": "logs/sessions/2026-12-04/1440-47257128762-1.jsonl",
-      "size": 57131,
-      "sha256": "09fa66057f3e7d197b46adaace31e13a6c91a9c807a48aa4a0762e17e1da40ec"
-    },
-    {
-      "path": "logs/sessions/2026-12-04/1445-47257128762-1.jsonl",
-      "size": 56032,
-      "sha256": "7289d882ad017ad2b8db35b4b874eb5965893124b564cb6d49a17dc61de2c9ec"
-    },
-    {
-      "path": "logs/sessions/2026-12-04/1450-47257128762-1.jsonl",
-      "size": 56478,
-      "sha256": "38646abcdaa568cb5d3dbafffe773e9fbdddda375124dad0f488d5c499e633b4"
-    },
-    {
-      "path": "logs/sessions/2026-12-04/1455-47257128762-1.jsonl",
-      "size": 56612,
-      "sha256": "fde9584da41f57b56f72d8afdba297cec8e41ede893e98e93ae5a0796b5973cf"
-    },
-    {
-      "path": "logs/sessions/2026-12-04/1500-47257128762-1.jsonl",
-      "size": 11746,
-      "sha256": "b0b858386f50fde9b326f7c8ba0479cfcd90ed30725c4a0c1d8c2d250f2ace64"
+      "path": "logs/sessions/2026-12-07/1050-47738687398-1.jsonl",
+      "size": 48736,
+      "sha256": "9a22e0480024cdf918643940b6f9f7f8ab40bba83f5e159d0f232c3afd671385"
     }
   ],
   "exports": [
@@ -528,8 +446,8 @@
     },
     {
       "path": "logs/equity.csv",
-      "size": 1716114,
-      "sha256": "50241cdaacafcb1c74ddefaef96c18e44b994dc75040891b87d609afeee1c882"
+      "size": 1714848,
+      "sha256": "0887e23bdb372a63346fcebe9e3499d6fdadc06f804d6289923c8554adfea166"
     }
   ]
 }
