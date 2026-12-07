@@ -2,18 +2,18 @@
   "cash": 200000,
   "positions": {},
   "last_scan_date": "2026-12-07",
-  "last_scan_time": "10:56:43",
+  "last_scan_time": "11:01:44",
   "pool_date": "2026-12-07",
   "pool_seen_nonempty": true,
   "valuation_stale_codes": [],
   "market_gate": {
-    "allowed": false,
-    "index_pct": null,
-    "index_time": null,
-    "checked_at": "2026-12-07T10:56:43.418190+08:00",
+    "allowed": true,
+    "index_pct": 3.94321510707738,
+    "index_time": "2026-12-07T11:01:00+08:00",
+    "checked_at": "2026-12-07T11:01:44.173922+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
-    "reason": "883958涨幅不可用/过期",
+    "reason": "连板指数开仓门槛满足",
     "date": "2026-12-07"
   },
   "migration": {
@@ -158,7 +158,7 @@
         "name": "神州信息",
         "theme": "量子科技",
         "role": "龙头",
-        "selection_scans": 18
+        "selection_scans": 26
       },
       "002076": {
         "first_selected_at": "2026-12-07T10:54:37.416754+08:00",
@@ -166,31 +166,31 @@
         "name": "星光股份",
         "theme": "量子科技",
         "role": "二龙头",
-        "selection_scans": 18
+        "selection_scans": 26
       }
     }
   },
-  "saved_at": "2026-12-07T10:56:43.418190+08:00",
+  "saved_at": "2026-12-07T11:01:44.173922+08:00",
   "equity": 200000,
-  "valuation_at": "2026-12-07T10:56:43.418190+08:00",
+  "valuation_at": "2026-12-07T11:01:44.173922+08:00",
   "health": {
-    "cycles": 25,
-    "pool_errors": 4,
+    "cycles": 84,
+    "pool_errors": 8,
     "quote_errors": 0,
     "fills": 0,
     "first_cycle": "2026-12-07T10:54:30.606719+08:00",
-    "last_cycle": "2026-12-07T10:56:43.418190+08:00",
+    "last_cycle": "2026-12-07T11:01:44.173922+08:00",
     "entry_coverage_start": "2026-12-07T10:54:37.416754+08:00",
     "opening_delay_seconds": 5077.416754,
-    "pool_ok": true,
+    "pool_ok": false,
     "quote_error": null
   },
-  "last_pool_size": 17,
+  "last_pool_size": 48,
   "last_valid_gate": {
     "allowed": true,
-    "index_pct": 3.918977721787642,
-    "index_time": "2026-12-07T10:55:00+08:00",
-    "checked_at": "2026-12-07T10:56:28.405907+08:00",
+    "index_pct": 3.94321510707738,
+    "index_time": "2026-12-07T11:01:00+08:00",
+    "checked_at": "2026-12-07T11:01:44.173922+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
     "reason": "连板指数开仓门槛满足",
