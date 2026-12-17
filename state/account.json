@@ -2,7 +2,7 @@
   "cash": 200000,
   "positions": {},
   "last_scan_date": "2026-12-17",
-  "last_scan_time": "10:17:31",
+  "last_scan_time": "10:20:48",
   "pool_date": "2026-12-17",
   "pool_seen_nonempty": true,
   "valuation_stale_codes": [],
@@ -10,7 +10,7 @@
     "allowed": false,
     "index_pct": null,
     "index_time": null,
-    "checked_at": "2026-12-17T10:17:31.491489+08:00",
+    "checked_at": "2026-12-17T10:20:48.587705+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
     "reason": "883958涨幅不可用/过期",
@@ -46,6 +46,18 @@
       "next_attempt": "2026-12-17T09:57:25.640566+08:00",
       "live_signal": true,
       "sent_at": "2026-12-17T09:57:30.646597+08:00"
+    },
+    "2026-12-17|002467|UNFILLED": {
+      "key": "2026-12-17|002467|UNFILLED",
+      "title": "S19 已封板/未成交｜二六三",
+      "body": "2026-12-17T10:20:42.774894+08:00\n002467 二六三｜网络安全｜龙头\n题材封板4只；连板6\n模拟仓门槛：禁止模拟新开仓；883958涨幅 不可用。883958涨幅不可用/过期。原选股信号仍有效，不代表成交。\n指数行情时间：None；这是当时读数，不是收盘值。\n候选来自当日实时池；提醒不等于模拟买入。\n扫描证据：49954935634-1:665\n\n记录编号：2026-12-17|002467|UNFILLED",
+      "status": "sent",
+      "created_at": "2026-12-17T10:20:42.774894+08:00",
+      "expires_at": "2026-12-17T10:22:42.774894+08:00",
+      "attempts": 1,
+      "next_attempt": "2026-12-17T10:20:42.774894+08:00",
+      "live_signal": true,
+      "sent_at": "2026-12-17T10:20:48.587705+08:00"
     }
   },
   "fill_ids": [],
@@ -61,19 +73,27 @@
         "theme": "人形机器人",
         "role": "二龙头",
         "selection_scans": 9
+      },
+      "002467": {
+        "first_selected_at": "2026-12-17T10:20:42.774894+08:00",
+        "first_evidence": "49954935634-1:665",
+        "name": "二六三",
+        "theme": "网络安全",
+        "role": "龙头",
+        "selection_scans": 2
       }
     }
   },
-  "saved_at": "2026-12-17T10:17:31.491489+08:00",
+  "saved_at": "2026-12-17T10:20:48.587705+08:00",
   "equity": 200000,
-  "valuation_at": "2026-12-17T10:17:31.491489+08:00",
+  "valuation_at": "2026-12-17T10:20:48.587705+08:00",
   "health": {
-    "cycles": 252,
+    "cycles": 291,
     "pool_errors": 0,
     "quote_errors": 0,
     "fills": 0,
     "first_cycle": "2026-12-17T09:56:28.246322+08:00",
-    "last_cycle": "2026-12-17T10:17:31.491489+08:00",
+    "last_cycle": "2026-12-17T10:20:48.587705+08:00",
     "entry_coverage_start": "2026-12-17T09:56:34.161952+08:00",
     "opening_delay_seconds": 1594.161952,
     "pool_ok": true,
@@ -82,9 +102,9 @@
   "last_pool_size": 30,
   "last_valid_gate": {
     "allowed": true,
-    "index_pct": 3.4018443561194767,
-    "index_time": "2026-12-17T10:16:00+08:00",
-    "checked_at": "2026-12-17T10:17:26.487458+08:00",
+    "index_pct": 3.653746741904418,
+    "index_time": "2026-12-17T10:19:00+08:00",
+    "checked_at": "2026-12-17T10:20:26.630079+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
     "reason": "连板指数开仓门槛满足",
