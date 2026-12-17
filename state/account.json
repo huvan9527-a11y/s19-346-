@@ -2,15 +2,15 @@
   "cash": 200000,
   "positions": {},
   "last_scan_date": "2026-12-17",
-  "last_scan_time": "10:36:00",
+  "last_scan_time": "10:40:28",
   "pool_date": "2026-12-17",
   "pool_seen_nonempty": true,
   "valuation_stale_codes": [],
   "market_gate": {
     "allowed": true,
-    "index_pct": 4.412559438624197,
-    "index_time": "2026-12-17T10:35:00+08:00",
-    "checked_at": "2026-12-17T10:36:00.756994+08:00",
+    "index_pct": 4.541907679582957,
+    "index_time": "2026-12-17T10:39:00+08:00",
+    "checked_at": "2026-12-17T10:40:28.630904+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
     "reason": "连板指数开仓门槛满足",
@@ -58,6 +58,18 @@
       "next_attempt": "2026-12-17T10:20:42.774894+08:00",
       "live_signal": true,
       "sent_at": "2026-12-17T10:20:48.587705+08:00"
+    },
+    "2026-12-17|600376|UNFILLED": {
+      "key": "2026-12-17|600376|UNFILLED",
+      "title": "S19 已封板/未成交｜首开股份",
+      "body": "2026-12-17T10:40:22.813794+08:00\n600376 首开股份｜人形机器人｜龙头\n题材封板6只；连板4\n模拟仓门槛：允许模拟开仓；883958涨幅 +4.54%。连板指数开仓门槛满足。原选股信号仍有效，不代表成交。\n指数行情时间：2026-12-17T10:39:00+08:00；这是当时读数，不是收盘值。\n候选来自当日实时池；提醒不等于模拟买入。\n扫描证据：49954935634-1:1147\n\n记录编号：2026-12-17|600376|UNFILLED",
+      "status": "sent",
+      "created_at": "2026-12-17T10:40:22.813794+08:00",
+      "expires_at": "2026-12-17T10:42:22.813794+08:00",
+      "attempts": 1,
+      "next_attempt": "2026-12-17T10:40:22.813794+08:00",
+      "live_signal": true,
+      "sent_at": "2026-12-17T10:40:28.630904+08:00"
     }
   },
   "fill_ids": [],
@@ -72,7 +84,7 @@
         "name": "鸣志电器",
         "theme": "人形机器人",
         "role": "二龙头",
-        "selection_scans": 9
+        "selection_scans": 11
       },
       "002467": {
         "first_selected_at": "2026-12-17T10:20:42.774894+08:00",
@@ -80,20 +92,28 @@
         "name": "二六三",
         "theme": "网络安全",
         "role": "龙头",
-        "selection_scans": 155
+        "selection_scans": 201
+      },
+      "600376": {
+        "first_selected_at": "2026-12-17T10:40:22.813794+08:00",
+        "first_evidence": "49954935634-1:1147",
+        "name": "首开股份",
+        "theme": "人形机器人",
+        "role": "龙头",
+        "selection_scans": 2
       }
     }
   },
-  "saved_at": "2026-12-17T10:36:00.756994+08:00",
+  "saved_at": "2026-12-17T10:40:28.630904+08:00",
   "equity": 200000,
-  "valuation_at": "2026-12-17T10:36:00.756994+08:00",
+  "valuation_at": "2026-12-17T10:40:28.630904+08:00",
   "health": {
-    "cycles": 448,
+    "cycles": 494,
     "pool_errors": 4,
     "quote_errors": 0,
     "fills": 0,
     "first_cycle": "2026-12-17T09:56:28.246322+08:00",
-    "last_cycle": "2026-12-17T10:36:00.756994+08:00",
+    "last_cycle": "2026-12-17T10:40:28.630904+08:00",
     "entry_coverage_start": "2026-12-17T09:56:34.161952+08:00",
     "opening_delay_seconds": 1594.161952,
     "pool_ok": true,
@@ -102,9 +122,9 @@
   "last_pool_size": 34,
   "last_valid_gate": {
     "allowed": true,
-    "index_pct": 4.412559438624197,
-    "index_time": "2026-12-17T10:35:00+08:00",
-    "checked_at": "2026-12-17T10:36:00.756994+08:00",
+    "index_pct": 4.541907679582957,
+    "index_time": "2026-12-17T10:39:00+08:00",
+    "checked_at": "2026-12-17T10:40:28.630904+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
     "reason": "连板指数开仓门槛满足",
