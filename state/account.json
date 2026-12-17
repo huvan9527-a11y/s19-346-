@@ -2,7 +2,7 @@
   "cash": 200000,
   "positions": {},
   "last_scan_date": "2026-12-17",
-  "last_scan_time": "10:50:34",
+  "last_scan_time": "10:55:37",
   "pool_date": "2026-12-17",
   "pool_seen_nonempty": true,
   "valuation_stale_codes": [],
@@ -10,7 +10,7 @@
     "allowed": false,
     "index_pct": null,
     "index_time": null,
-    "checked_at": "2026-12-17T10:50:34.581265+08:00",
+    "checked_at": "2026-12-17T10:55:37.810662+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
     "reason": "883958涨幅不可用/过期",
@@ -84,7 +84,7 @@
         "name": "鸣志电器",
         "theme": "人形机器人",
         "role": "二龙头",
-        "selection_scans": 112
+        "selection_scans": 164
       },
       "002467": {
         "first_selected_at": "2026-12-17T10:20:42.774894+08:00",
@@ -92,7 +92,7 @@
         "name": "二六三",
         "theme": "网络安全",
         "role": "龙头",
-        "selection_scans": 305
+        "selection_scans": 357
       },
       "600376": {
         "first_selected_at": "2026-12-17T10:40:22.813794+08:00",
@@ -100,31 +100,31 @@
         "name": "首开股份",
         "theme": "人形机器人",
         "role": "龙头",
-        "selection_scans": 103
+        "selection_scans": 155
       }
     }
   },
-  "saved_at": "2026-12-17T10:50:34.581265+08:00",
+  "saved_at": "2026-12-17T10:55:37.810662+08:00",
   "equity": 200000,
-  "valuation_at": "2026-12-17T10:50:34.581265+08:00",
+  "valuation_at": "2026-12-17T10:55:37.810662+08:00",
   "health": {
-    "cycles": 598,
+    "cycles": 650,
     "pool_errors": 4,
     "quote_errors": 0,
     "fills": 0,
     "first_cycle": "2026-12-17T09:56:28.246322+08:00",
-    "last_cycle": "2026-12-17T10:50:34.581265+08:00",
+    "last_cycle": "2026-12-17T10:55:37.810662+08:00",
     "entry_coverage_start": "2026-12-17T09:56:34.161952+08:00",
     "opening_delay_seconds": 1594.161952,
     "pool_ok": true,
     "quote_error": null
   },
-  "last_pool_size": 36,
+  "last_pool_size": 34,
   "last_valid_gate": {
     "allowed": true,
-    "index_pct": 3.997793084791712,
-    "index_time": "2026-12-17T10:49:00+08:00",
-    "checked_at": "2026-12-17T10:50:28.770769+08:00",
+    "index_pct": 3.649432413124565,
+    "index_time": "2026-12-17T10:54:00+08:00",
+    "checked_at": "2026-12-17T10:55:26.197260+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
     "reason": "连板指数开仓门槛满足",
