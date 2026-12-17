@@ -2,18 +2,18 @@
   "cash": 200000,
   "positions": {},
   "last_scan_date": "2026-12-17",
-  "last_scan_time": "09:57:25",
+  "last_scan_time": "09:57:30",
   "pool_date": "2026-12-17",
   "pool_seen_nonempty": true,
   "valuation_stale_codes": [],
   "market_gate": {
-    "allowed": true,
-    "index_pct": 3.637375613237137,
-    "index_time": "2026-12-17T09:56:00+08:00",
-    "checked_at": "2026-12-17T09:57:25.640566+08:00",
+    "allowed": false,
+    "index_pct": null,
+    "index_time": null,
+    "checked_at": "2026-12-17T09:57:30.646597+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
-    "reason": "连板指数开仓门槛满足",
+    "reason": "883958涨幅不可用/过期",
     "date": "2026-12-17"
   },
   "migration": {
@@ -39,12 +39,13 @@
       "key": "2026-12-17|STATUS|NO_SIGNAL",
       "title": "S19 扫描正常｜本轮暂无候选",
       "body": "2026-12-17T09:57:25.640566+08:00\n当日实时池已成功获取，本轮没有通过全部S19条件的股票。后续继续监控。\n\n记录编号：2026-12-17|STATUS|NO_SIGNAL",
-      "status": "pending",
+      "status": "sent",
       "created_at": "2026-12-17T09:57:25.640566+08:00",
       "expires_at": "2026-12-17T09:59:25.640566+08:00",
-      "attempts": 0,
+      "attempts": 1,
       "next_attempt": "2026-12-17T09:57:25.640566+08:00",
-      "live_signal": true
+      "live_signal": true,
+      "sent_at": "2026-12-17T09:57:30.646597+08:00"
     }
   },
   "fill_ids": [],
@@ -63,16 +64,16 @@
       }
     }
   },
-  "saved_at": "2026-12-17T09:57:25.640566+08:00",
+  "saved_at": "2026-12-17T09:57:30.646597+08:00",
   "equity": 200000,
-  "valuation_at": "2026-12-17T09:57:25.640566+08:00",
+  "valuation_at": "2026-12-17T09:57:30.646597+08:00",
   "health": {
-    "cycles": 11,
+    "cycles": 12,
     "pool_errors": 0,
     "quote_errors": 0,
     "fills": 0,
     "first_cycle": "2026-12-17T09:56:28.246322+08:00",
-    "last_cycle": "2026-12-17T09:57:25.640566+08:00",
+    "last_cycle": "2026-12-17T09:57:30.646597+08:00",
     "entry_coverage_start": "2026-12-17T09:56:34.161952+08:00",
     "opening_delay_seconds": 1594.161952,
     "pool_ok": true,
