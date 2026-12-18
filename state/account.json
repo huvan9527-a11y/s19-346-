@@ -2,18 +2,18 @@
   "cash": 200000,
   "positions": {},
   "last_scan_date": "2026-12-18",
-  "last_scan_time": "09:25:08",
+  "last_scan_time": "09:30:08",
   "pool_date": "2026-12-18",
-  "pool_seen_nonempty": false,
+  "pool_seen_nonempty": true,
   "valuation_stale_codes": [],
   "market_gate": {
     "allowed": false,
     "index_pct": null,
     "index_time": null,
-    "checked_at": "2026-12-18T09:25:08.317754+08:00",
+    "checked_at": "2026-12-18T09:30:08.644761+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
-    "reason": "竞价阶段禁止模拟开仓；883958涨幅不可用/过期",
+    "reason": "883958涨幅不可用/过期",
     "date": "2026-12-18"
   },
   "migration": {
@@ -104,21 +104,21 @@
       }
     }
   },
-  "saved_at": "2026-12-18T09:25:08.317754+08:00",
+  "saved_at": "2026-12-18T09:30:08.644761+08:00",
   "equity": 200000,
-  "valuation_at": "2026-12-18T09:25:08.317754+08:00",
+  "valuation_at": "2026-12-18T09:30:08.644761+08:00",
   "health": {
-    "cycles": 121,
-    "pool_errors": 8,
+    "cycles": 181,
+    "pool_errors": 21,
     "quote_errors": 0,
     "fills": 0,
     "first_cycle": "2026-12-18T09:15:07.933173+08:00",
-    "last_cycle": "2026-12-18T09:25:08.317754+08:00",
+    "last_cycle": "2026-12-18T09:30:08.644761+08:00",
     "entry_coverage_start": null,
-    "pool_ok": true,
+    "pool_ok": false,
     "quote_error": null
   },
-  "last_pool_size": 0,
+  "last_pool_size": 3,
   "last_valid_gate": {
     "allowed": true,
     "index_pct": 3.6697719469127588,
