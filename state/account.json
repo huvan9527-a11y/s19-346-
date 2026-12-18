@@ -2,18 +2,18 @@
   "cash": 200000,
   "positions": {},
   "last_scan_date": "2026-12-18",
-  "last_scan_time": "10:30:39",
+  "last_scan_time": "10:35:43",
   "pool_date": "2026-12-18",
   "pool_seen_nonempty": true,
   "valuation_stale_codes": [],
   "market_gate": {
-    "allowed": true,
-    "index_pct": 2.773866425840632,
-    "index_time": "2026-12-18T10:30:00+08:00",
-    "checked_at": "2026-12-18T10:30:39.553848+08:00",
+    "allowed": false,
+    "index_pct": null,
+    "index_time": null,
+    "checked_at": "2026-12-18T10:35:43.903193+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
-    "reason": "连板指数开仓门槛满足",
+    "reason": "883958涨幅不可用/过期",
     "date": "2026-12-18"
   },
   "migration": {
@@ -186,7 +186,7 @@
         "name": "海马汽车",
         "theme": "海南自贸港",
         "role": "龙头",
-        "selection_scans": 168
+        "selection_scans": 220
       },
       "002031": {
         "first_selected_at": "2026-12-18T10:20:27.220707+08:00",
@@ -198,27 +198,27 @@
       }
     }
   },
-  "saved_at": "2026-12-18T10:30:39.553848+08:00",
+  "saved_at": "2026-12-18T10:35:43.903193+08:00",
   "equity": 200000,
-  "valuation_at": "2026-12-18T10:30:39.553848+08:00",
+  "valuation_at": "2026-12-18T10:35:43.903193+08:00",
   "health": {
-    "cycles": 865,
+    "cycles": 917,
     "pool_errors": 325,
     "quote_errors": 0,
     "fills": 0,
     "first_cycle": "2026-12-18T09:15:07.933173+08:00",
-    "last_cycle": "2026-12-18T10:30:39.553848+08:00",
+    "last_cycle": "2026-12-18T10:35:43.903193+08:00",
     "entry_coverage_start": "2026-12-18T09:30:33.677497+08:00",
     "opening_delay_seconds": 33.677497,
     "pool_ok": true,
     "quote_error": null
   },
-  "last_pool_size": 40,
+  "last_pool_size": 37,
   "last_valid_gate": {
     "allowed": true,
-    "index_pct": 2.773866425840632,
-    "index_time": "2026-12-18T10:30:00+08:00",
-    "checked_at": "2026-12-18T10:30:39.553848+08:00",
+    "index_pct": 2.8941447080212956,
+    "index_time": "2026-12-18T10:34:00+08:00",
+    "checked_at": "2026-12-18T10:35:26.402509+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
     "reason": "连板指数开仓门槛满足",
