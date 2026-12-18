@@ -2,18 +2,18 @@
   "cash": 200000,
   "positions": {},
   "last_scan_date": "2026-12-18",
-  "last_scan_time": "09:50:09",
+  "last_scan_time": "09:51:27",
   "pool_date": "2026-12-18",
   "pool_seen_nonempty": true,
   "valuation_stale_codes": [],
   "market_gate": {
-    "allowed": false,
-    "index_pct": null,
-    "index_time": null,
-    "checked_at": "2026-12-18T09:50:09.623676+08:00",
+    "allowed": true,
+    "index_pct": 4.414654550220232,
+    "index_time": "2026-12-18T09:50:00+08:00",
+    "checked_at": "2026-12-18T09:51:27.591650+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
-    "reason": "883958涨幅不可用/过期",
+    "reason": "连板指数开仓门槛满足",
     "date": "2026-12-18"
   },
   "migration": {
@@ -82,6 +82,30 @@
       "next_attempt": "2026-12-18T09:35:03.825188+08:00",
       "live_signal": true,
       "sent_at": "2026-12-18T09:35:08.831779+08:00"
+    },
+    "2026-12-18|603266|UNFILLED": {
+      "key": "2026-12-18|603266|UNFILLED",
+      "title": "S19 已封板/未成交｜天龙股份",
+      "body": "2026-12-18T09:51:15.906747+08:00\n603266 天龙股份｜人形机器人｜龙头\n题材封板4只；连板2\n模拟仓门槛：禁止模拟新开仓；883958涨幅 不可用。883958涨幅不可用/过期。原选股信号仍有效，不代表成交。\n指数行情时间：None；这是当时读数，不是收盘值。\n候选来自当日实时池；提醒不等于模拟买入。\n扫描证据：50197495483-1:1133\n\n记录编号：2026-12-18|603266|UNFILLED",
+      "status": "sent",
+      "created_at": "2026-12-18T09:51:15.906747+08:00",
+      "expires_at": "2026-12-18T09:53:15.906747+08:00",
+      "attempts": 1,
+      "next_attempt": "2026-12-18T09:51:15.906747+08:00",
+      "live_signal": true,
+      "sent_at": "2026-12-18T09:51:21.750031+08:00"
+    },
+    "2026-12-18|000573|UNFILLED": {
+      "key": "2026-12-18|000573|UNFILLED",
+      "title": "S19 已封板/未成交｜粤宏远A",
+      "body": "2026-12-18T09:51:15.906747+08:00\n000573 粤宏远A｜人形机器人｜二龙头\n题材封板4只；连板2\n模拟仓门槛：禁止模拟新开仓；883958涨幅 不可用。883958涨幅不可用/过期。原选股信号仍有效，不代表成交。\n指数行情时间：None；这是当时读数，不是收盘值。\n候选来自当日实时池；提醒不等于模拟买入。\n扫描证据：50197495483-1:1133\n\n记录编号：2026-12-18|000573|UNFILLED",
+      "status": "sent",
+      "created_at": "2026-12-18T09:51:15.906747+08:00",
+      "expires_at": "2026-12-18T09:53:15.906747+08:00",
+      "attempts": 1,
+      "next_attempt": "2026-12-18T09:51:15.906747+08:00",
+      "live_signal": true,
+      "sent_at": "2026-12-18T09:51:27.591650+08:00"
     }
   },
   "fill_ids": [],
@@ -114,29 +138,47 @@
         "role": "龙头",
         "selection_scans": 179
       }
+    },
+    "2026-12-18": {
+      "603266": {
+        "first_selected_at": "2026-12-18T09:51:15.906747+08:00",
+        "first_evidence": "50197495483-1:1133",
+        "name": "天龙股份",
+        "theme": "人形机器人",
+        "role": "龙头",
+        "selection_scans": 3
+      },
+      "000573": {
+        "first_selected_at": "2026-12-18T09:51:15.906747+08:00",
+        "first_evidence": "50197495483-1:1133",
+        "name": "粤宏远A",
+        "theme": "人形机器人",
+        "role": "二龙头",
+        "selection_scans": 3
+      }
     }
   },
-  "saved_at": "2026-12-18T09:50:09.623676+08:00",
+  "saved_at": "2026-12-18T09:51:27.591650+08:00",
   "equity": 200000,
-  "valuation_at": "2026-12-18T09:50:09.623676+08:00",
+  "valuation_at": "2026-12-18T09:51:27.591650+08:00",
   "health": {
-    "cycles": 421,
-    "pool_errors": 140,
+    "cycles": 436,
+    "pool_errors": 152,
     "quote_errors": 0,
     "fills": 0,
     "first_cycle": "2026-12-18T09:15:07.933173+08:00",
-    "last_cycle": "2026-12-18T09:50:09.623676+08:00",
+    "last_cycle": "2026-12-18T09:51:27.591650+08:00",
     "entry_coverage_start": "2026-12-18T09:30:33.677497+08:00",
     "opening_delay_seconds": 33.677497,
-    "pool_ok": false,
+    "pool_ok": true,
     "quote_error": null
   },
-  "last_pool_size": 26,
+  "last_pool_size": 29,
   "last_valid_gate": {
     "allowed": true,
-    "index_pct": 4.160382369673754,
-    "index_time": "2026-12-18T09:48:00+08:00",
-    "checked_at": "2026-12-18T09:49:29.599379+08:00",
+    "index_pct": 4.414654550220232,
+    "index_time": "2026-12-18T09:50:00+08:00",
+    "checked_at": "2026-12-18T09:51:27.591650+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
     "reason": "连板指数开仓门槛满足",
