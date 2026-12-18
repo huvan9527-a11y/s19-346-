@@ -2,15 +2,15 @@
   "cash": 200000,
   "positions": {},
   "last_scan_date": "2026-12-18",
-  "last_scan_time": "10:40:48",
+  "last_scan_time": "10:45:52",
   "pool_date": "2026-12-18",
   "pool_seen_nonempty": true,
   "valuation_stale_codes": [],
   "market_gate": {
     "allowed": true,
-    "index_pct": 2.30799952367704,
-    "index_time": "2026-12-18T10:40:00+08:00",
-    "checked_at": "2026-12-18T10:40:48.386533+08:00",
+    "index_pct": 2.190913443571696,
+    "index_time": "2026-12-18T10:45:00+08:00",
+    "checked_at": "2026-12-18T10:45:52.369435+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
     "reason": "连板指数开仓门槛满足",
@@ -178,7 +178,7 @@
         "name": "粤宏远A",
         "theme": "人形机器人",
         "role": "龙头",
-        "selection_scans": 198
+        "selection_scans": 250
       },
       "000572": {
         "first_selected_at": "2026-12-18T10:10:39.015381+08:00",
@@ -186,7 +186,7 @@
         "name": "海马汽车",
         "theme": "海南自贸港",
         "role": "龙头",
-        "selection_scans": 272
+        "selection_scans": 324
       },
       "002031": {
         "first_selected_at": "2026-12-18T10:20:27.220707+08:00",
@@ -194,31 +194,31 @@
         "name": "巨轮智能",
         "theme": "人形机器人",
         "role": "二龙头",
-        "selection_scans": 67
+        "selection_scans": 119
       }
     }
   },
-  "saved_at": "2026-12-18T10:40:48.386533+08:00",
+  "saved_at": "2026-12-18T10:45:52.369435+08:00",
   "equity": 200000,
-  "valuation_at": "2026-12-18T10:40:48.386533+08:00",
+  "valuation_at": "2026-12-18T10:45:52.369435+08:00",
   "health": {
-    "cycles": 969,
+    "cycles": 1021,
     "pool_errors": 325,
     "quote_errors": 0,
     "fills": 0,
     "first_cycle": "2026-12-18T09:15:07.933173+08:00",
-    "last_cycle": "2026-12-18T10:40:48.386533+08:00",
+    "last_cycle": "2026-12-18T10:45:52.369435+08:00",
     "entry_coverage_start": "2026-12-18T09:30:33.677497+08:00",
     "opening_delay_seconds": 33.677497,
     "pool_ok": true,
     "quote_error": null
   },
-  "last_pool_size": 37,
+  "last_pool_size": 38,
   "last_valid_gate": {
     "allowed": true,
-    "index_pct": 2.30799952367704,
-    "index_time": "2026-12-18T10:40:00+08:00",
-    "checked_at": "2026-12-18T10:40:48.386533+08:00",
+    "index_pct": 2.190913443571696,
+    "index_time": "2026-12-18T10:45:00+08:00",
+    "checked_at": "2026-12-18T10:45:52.369435+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
     "reason": "连板指数开仓门槛满足",
