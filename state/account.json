@@ -2,15 +2,15 @@
   "cash": 200000,
   "positions": {},
   "last_scan_date": "2026-12-21",
-  "last_scan_time": "10:57:22",
+  "last_scan_time": "11:02:22",
   "pool_date": "2026-12-21",
   "pool_seen_nonempty": true,
   "valuation_stale_codes": [],
   "market_gate": {
     "allowed": true,
-    "index_pct": 5.056600993799298,
-    "index_time": "2026-12-21T10:56:00+08:00",
-    "checked_at": "2026-12-21T10:57:22.011641+08:00",
+    "index_pct": 4.788958816664524,
+    "index_time": "2026-12-21T11:01:00+08:00",
+    "checked_at": "2026-12-21T11:02:22.204309+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
     "reason": "连板指数开仓门槛满足",
@@ -276,7 +276,7 @@
         "name": "太极股份",
         "theme": "数据安全",
         "role": "龙头",
-        "selection_scans": 682
+        "selection_scans": 688
       },
       "603051": {
         "first_selected_at": "2026-12-21T10:00:52.125344+08:00",
@@ -300,7 +300,7 @@
         "name": "海能达",
         "theme": "量子科技",
         "role": "龙头",
-        "selection_scans": 361
+        "selection_scans": 367
       },
       "002212": {
         "first_selected_at": "2026-12-21T10:30:44.469995+08:00",
@@ -308,31 +308,31 @@
         "name": "天融信",
         "theme": "AI安全",
         "role": "龙头",
-        "selection_scans": 274
+        "selection_scans": 280
       }
     }
   },
-  "saved_at": "2026-12-21T10:57:22.011641+08:00",
+  "saved_at": "2026-12-21T11:02:22.204309+08:00",
   "equity": 200000,
-  "valuation_at": "2026-12-21T10:57:22.011641+08:00",
+  "valuation_at": "2026-12-21T11:02:22.204309+08:00",
   "health": {
-    "cycles": 1112,
+    "cycles": 1171,
     "pool_errors": 8,
     "quote_errors": 0,
     "fills": 0,
     "first_cycle": "2026-12-21T09:15:05.439867+08:00",
-    "last_cycle": "2026-12-21T10:57:22.011641+08:00",
+    "last_cycle": "2026-12-21T11:02:22.204309+08:00",
     "entry_coverage_start": "2026-12-21T09:30:01.011589+08:00",
     "opening_delay_seconds": 1.011589,
-    "pool_ok": true,
+    "pool_ok": false,
     "quote_error": null
   },
-  "last_pool_size": 59,
+  "last_pool_size": 60,
   "last_valid_gate": {
     "allowed": true,
-    "index_pct": 5.056600993799298,
-    "index_time": "2026-12-21T10:56:00+08:00",
-    "checked_at": "2026-12-21T10:57:22.011641+08:00",
+    "index_pct": 4.788958816664524,
+    "index_time": "2026-12-21T11:01:00+08:00",
+    "checked_at": "2026-12-21T11:02:22.204309+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
     "reason": "连板指数开仓门槛满足",
