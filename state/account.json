@@ -2,18 +2,18 @@
   "cash": 200000,
   "positions": {},
   "last_scan_date": "2026-12-21",
-  "last_scan_time": "10:00:57",
+  "last_scan_time": "10:06:02",
   "pool_date": "2026-12-21",
   "pool_seen_nonempty": true,
   "valuation_stale_codes": [],
   "market_gate": {
-    "allowed": false,
-    "index_pct": null,
-    "index_time": null,
-    "checked_at": "2026-12-21T10:00:57.968679+08:00",
+    "allowed": true,
+    "index_pct": 4.799913929824529,
+    "index_time": "2026-12-21T10:05:00+08:00",
+    "checked_at": "2026-12-21T10:06:02.204568+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
-    "reason": "883958涨幅不可用/过期",
+    "reason": "连板指数开仓门槛满足",
     "date": "2026-12-21"
   },
   "migration": {
@@ -240,7 +240,7 @@
         "name": "太极股份",
         "theme": "数据安全",
         "role": "龙头",
-        "selection_scans": 107
+        "selection_scans": 159
       },
       "603051": {
         "first_selected_at": "2026-12-21T10:00:52.125344+08:00",
@@ -248,31 +248,31 @@
         "name": "鹿山新材",
         "theme": "人形机器人",
         "role": "二龙头",
-        "selection_scans": 2
+        "selection_scans": 51
       }
     }
   },
-  "saved_at": "2026-12-21T10:00:57.968679+08:00",
+  "saved_at": "2026-12-21T10:06:02.204568+08:00",
   "equity": 200000,
-  "valuation_at": "2026-12-21T10:00:57.968679+08:00",
+  "valuation_at": "2026-12-21T10:06:02.204568+08:00",
   "health": {
-    "cycles": 533,
+    "cycles": 585,
     "pool_errors": 4,
     "quote_errors": 0,
     "fills": 0,
     "first_cycle": "2026-12-21T09:15:05.439867+08:00",
-    "last_cycle": "2026-12-21T10:00:57.968679+08:00",
+    "last_cycle": "2026-12-21T10:06:02.204568+08:00",
     "entry_coverage_start": "2026-12-21T09:30:01.011589+08:00",
     "opening_delay_seconds": 1.011589,
     "pool_ok": true,
     "quote_error": null
   },
-  "last_pool_size": 39,
+  "last_pool_size": 44,
   "last_valid_gate": {
     "allowed": true,
-    "index_pct": 5.0267244040762105,
-    "index_time": "2026-12-21T09:59:00+08:00",
-    "checked_at": "2026-12-21T10:00:28.800917+08:00",
+    "index_pct": 4.799913929824529,
+    "index_time": "2026-12-21T10:05:00+08:00",
+    "checked_at": "2026-12-21T10:06:02.204568+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
     "reason": "连板指数开仓门槛满足",
