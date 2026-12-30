@@ -2,15 +2,15 @@
   "cash": 200000,
   "positions": {},
   "last_scan_date": "2026-12-30",
-  "last_scan_time": "11:27:55",
+  "last_scan_time": "11:30:55",
   "pool_date": "2026-12-30",
   "pool_seen_nonempty": true,
   "valuation_stale_codes": [],
   "market_gate": {
     "allowed": true,
-    "index_pct": 3.8937990926850796,
-    "index_time": "2026-12-30T11:27:00+08:00",
-    "checked_at": "2026-12-30T11:27:55.791868+08:00",
+    "index_pct": 3.686996621198979,
+    "index_time": "2026-12-30T11:30:00+08:00",
+    "checked_at": "2026-12-30T11:30:55.872730+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
     "reason": "连板指数开仓门槛满足",
@@ -208,16 +208,16 @@
       }
     }
   },
-  "saved_at": "2026-12-30T11:27:55.791868+08:00",
+  "saved_at": "2026-12-30T11:31:00.874357+08:00",
   "equity": 200000,
-  "valuation_at": "2026-12-30T11:27:55.791868+08:00",
+  "valuation_at": "2026-12-30T11:30:55.872730+08:00",
   "health": {
-    "cycles": 787,
+    "cycles": 823,
     "pool_errors": 12,
     "quote_errors": 0,
     "fills": 0,
     "first_cycle": "2026-12-30T10:17:13.564269+08:00",
-    "last_cycle": "2026-12-30T11:27:55.791868+08:00",
+    "last_cycle": "2026-12-30T11:30:55.872730+08:00",
     "entry_coverage_start": "2026-12-30T10:17:19.743456+08:00",
     "opening_delay_seconds": 2839.743456,
     "pool_ok": false,
@@ -226,16 +226,16 @@
   "last_pool_size": 27,
   "last_valid_gate": {
     "allowed": true,
-    "index_pct": 3.8937990926850796,
-    "index_time": "2026-12-30T11:27:00+08:00",
-    "checked_at": "2026-12-30T11:27:55.791868+08:00",
+    "index_pct": 3.686996621198979,
+    "index_time": "2026-12-30T11:30:00+08:00",
+    "checked_at": "2026-12-30T11:30:55.872730+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
     "reason": "连板指数开仓门槛满足",
     "date": "2026-12-30"
   },
-  "morning_completed_at": "2026-12-28T11:31:01.604002+08:00",
-  "session_finished_at": "2026-12-28T11:31:01.604002+08:00",
+  "morning_completed_at": "2026-12-30T11:31:00.874357+08:00",
+  "session_finished_at": "2026-12-30T11:31:00.874357+08:00",
   "session_history": {
     "2026-10-27": {
       "morning": {
@@ -579,6 +579,18 @@
         "last_cycle": "2026-12-28T11:30:56.599968+08:00",
         "entry_coverage_start": "2026-12-28T09:43:52.051134+08:00",
         "opening_delay_seconds": 832.051134
+      }
+    },
+    "2026-12-30": {
+      "morning": {
+        "cycles": 823,
+        "pool_errors": 12,
+        "quote_errors": 0,
+        "fills": 0,
+        "first_cycle": "2026-12-30T10:17:13.564269+08:00",
+        "last_cycle": "2026-12-30T11:30:55.872730+08:00",
+        "entry_coverage_start": "2026-12-30T10:17:19.743456+08:00",
+        "opening_delay_seconds": 2839.743456
       }
     }
   }
