@@ -2,18 +2,18 @@
   "cash": 200000,
   "positions": {},
   "last_scan_date": "2026-12-30",
-  "last_scan_time": "10:27:31",
+  "last_scan_time": "10:32:35",
   "pool_date": "2026-12-30",
   "pool_seen_nonempty": true,
   "valuation_stale_codes": [],
   "market_gate": {
-    "allowed": false,
-    "index_pct": null,
-    "index_time": null,
-    "checked_at": "2026-12-30T10:27:31.338825+08:00",
+    "allowed": true,
+    "index_pct": 4.463379497459319,
+    "index_time": "2026-12-30T10:32:00+08:00",
+    "checked_at": "2026-12-30T10:32:35.376338+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
-    "reason": "883958涨幅不可用/过期",
+    "reason": "连板指数开仓门槛满足",
     "date": "2026-12-30"
   },
   "migration": {
@@ -192,20 +192,20 @@
         "name": "启明星辰",
         "theme": "网络安全",
         "role": "龙头",
-        "selection_scans": 102
+        "selection_scans": 154
       }
     }
   },
-  "saved_at": "2026-12-30T10:27:31.338825+08:00",
+  "saved_at": "2026-12-30T10:32:35.376338+08:00",
   "equity": 200000,
-  "valuation_at": "2026-12-30T10:27:31.338825+08:00",
+  "valuation_at": "2026-12-30T10:32:35.376338+08:00",
   "health": {
-    "cycles": 107,
+    "cycles": 159,
     "pool_errors": 4,
     "quote_errors": 0,
     "fills": 0,
     "first_cycle": "2026-12-30T10:17:13.564269+08:00",
-    "last_cycle": "2026-12-30T10:27:31.338825+08:00",
+    "last_cycle": "2026-12-30T10:32:35.376338+08:00",
     "entry_coverage_start": "2026-12-30T10:17:19.743456+08:00",
     "opening_delay_seconds": 2839.743456,
     "pool_ok": true,
@@ -214,9 +214,9 @@
   "last_pool_size": 29,
   "last_valid_gate": {
     "allowed": true,
-    "index_pct": 3.9216999541719755,
-    "index_time": "2026-12-30T10:26:00+08:00",
-    "checked_at": "2026-12-30T10:27:25.507467+08:00",
+    "index_pct": 4.463379497459319,
+    "index_time": "2026-12-30T10:32:00+08:00",
+    "checked_at": "2026-12-30T10:32:35.376338+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
     "reason": "连板指数开仓门槛满足",
