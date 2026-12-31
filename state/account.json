@@ -1,20 +1,20 @@
 {
   "cash": 200000,
   "positions": {},
-  "last_scan_date": "2026-12-30",
-  "last_scan_time": "11:30:55",
-  "pool_date": "2026-12-30",
+  "last_scan_date": "2026-12-31",
+  "last_scan_time": "09:59:36",
+  "pool_date": "2026-12-31",
   "pool_seen_nonempty": true,
   "valuation_stale_codes": [],
   "market_gate": {
     "allowed": true,
-    "index_pct": 3.686996621198979,
-    "index_time": "2026-12-30T11:30:00+08:00",
-    "checked_at": "2026-12-30T11:30:55.872730+08:00",
+    "index_pct": 2.677584955133616,
+    "index_time": "2026-12-31T09:59:00+08:00",
+    "checked_at": "2026-12-31T09:59:36.695609+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
     "reason": "连板指数开仓门槛满足",
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   },
   "migration": {
     "date": "2026-10-24",
@@ -23,18 +23,6 @@
   },
   "pending_intents": {},
   "notifications": {
-    "2026-12-23|STATUS|NO_SIGNAL": {
-      "key": "2026-12-23|STATUS|NO_SIGNAL",
-      "title": "S19 扫描正常｜本轮暂无候选",
-      "body": "2026-12-23T09:47:57.004992+08:00\n当日实时池已成功获取，本轮没有通过全部S19条件的股票。后续继续监控。\n\n记录编号：2026-12-23|STATUS|NO_SIGNAL",
-      "status": "sent",
-      "created_at": "2026-12-23T09:47:57.004992+08:00",
-      "expires_at": "2026-12-23T09:49:57.004992+08:00",
-      "attempts": 1,
-      "next_attempt": "2026-12-23T09:47:57.004992+08:00",
-      "live_signal": true,
-      "sent_at": "2026-12-23T09:48:02.011535+08:00"
-    },
     "2026-12-24|STATUS|NO_SIGNAL": {
       "key": "2026-12-24|STATUS|NO_SIGNAL",
       "title": "S19 扫描正常｜本轮暂无候选",
@@ -154,11 +142,35 @@
       "next_attempt": "2026-12-30T10:52:44.570906+08:00",
       "live_signal": true,
       "sent_at": "2026-12-30T10:52:49.579530+08:00"
+    },
+    "2026-12-31|003029|UNFILLED": {
+      "key": "2026-12-31|003029|UNFILLED",
+      "title": "S19 已封板/未成交｜吉大正元",
+      "body": "2026-12-31T09:59:25.009706+08:00\n003029 吉大正元｜数据安全｜龙头\n题材封板6只；连板3\n模拟仓门槛：允许模拟开仓；883958涨幅 +2.68%。连板指数开仓门槛满足。原选股信号仍有效，不代表成交。\n指数行情时间：2026-12-31T09:59:00+08:00；这是当时读数，不是收盘值。\n候选来自当日实时池；提醒不等于模拟买入。\n扫描证据：52882691228-1:8\n\n记录编号：2026-12-31|003029|UNFILLED",
+      "status": "sent",
+      "created_at": "2026-12-31T09:59:25.009706+08:00",
+      "expires_at": "2026-12-31T10:01:25.009706+08:00",
+      "attempts": 1,
+      "next_attempt": "2026-12-31T09:59:25.009706+08:00",
+      "live_signal": true,
+      "sent_at": "2026-12-31T09:59:30.849690+08:00"
+    },
+    "2026-12-31|600850|UNFILLED": {
+      "key": "2026-12-31|600850|UNFILLED",
+      "title": "S19 已封板/未成交｜电科数字",
+      "body": "2026-12-31T09:59:25.009706+08:00\n600850 电科数字｜网络安全｜二龙头\n题材封板4只；连板2\n模拟仓门槛：允许模拟开仓；883958涨幅 +2.68%。连板指数开仓门槛满足。原选股信号仍有效，不代表成交。\n指数行情时间：2026-12-31T09:59:00+08:00；这是当时读数，不是收盘值。\n候选来自当日实时池；提醒不等于模拟买入。\n扫描证据：52882691228-1:8\n\n记录编号：2026-12-31|600850|UNFILLED",
+      "status": "sent",
+      "created_at": "2026-12-31T09:59:25.009706+08:00",
+      "expires_at": "2026-12-31T10:01:25.009706+08:00",
+      "attempts": 1,
+      "next_attempt": "2026-12-31T09:59:25.009706+08:00",
+      "live_signal": true,
+      "sent_at": "2026-12-31T09:59:36.695609+08:00"
     }
   },
   "fill_ids": [],
   "schema": "s19-session-v2",
-  "engine_day": "2026-12-30",
+  "engine_day": "2026-12-31",
   "phase": "morning",
   "day_activity": {
     "2026-12-24": {
@@ -206,33 +218,51 @@
         "role": "龙头",
         "selection_scans": 362
       }
+    },
+    "2026-12-31": {
+      "003029": {
+        "first_selected_at": "2026-12-31T09:59:25.009706+08:00",
+        "first_evidence": "52882691228-1:8",
+        "name": "吉大正元",
+        "theme": "数据安全",
+        "role": "龙头",
+        "selection_scans": 3
+      },
+      "600850": {
+        "first_selected_at": "2026-12-31T09:59:25.009706+08:00",
+        "first_evidence": "52882691228-1:8",
+        "name": "电科数字",
+        "theme": "网络安全",
+        "role": "二龙头",
+        "selection_scans": 3
+      }
     }
   },
-  "saved_at": "2026-12-30T11:31:00.874357+08:00",
+  "saved_at": "2026-12-31T09:59:36.695609+08:00",
   "equity": 200000,
-  "valuation_at": "2026-12-30T11:30:55.872730+08:00",
+  "valuation_at": "2026-12-31T09:59:36.695609+08:00",
   "health": {
-    "cycles": 823,
-    "pool_errors": 12,
+    "cycles": 4,
+    "pool_errors": 0,
     "quote_errors": 0,
     "fills": 0,
-    "first_cycle": "2026-12-30T10:17:13.564269+08:00",
-    "last_cycle": "2026-12-30T11:30:55.872730+08:00",
-    "entry_coverage_start": "2026-12-30T10:17:19.743456+08:00",
-    "opening_delay_seconds": 2839.743456,
-    "pool_ok": false,
+    "first_cycle": "2026-12-31T09:59:19.091426+08:00",
+    "last_cycle": "2026-12-31T09:59:36.695609+08:00",
+    "entry_coverage_start": "2026-12-31T09:59:25.009706+08:00",
+    "opening_delay_seconds": 1765.009706,
+    "pool_ok": true,
     "quote_error": null
   },
-  "last_pool_size": 27,
+  "last_pool_size": 29,
   "last_valid_gate": {
     "allowed": true,
-    "index_pct": 3.686996621198979,
-    "index_time": "2026-12-30T11:30:00+08:00",
-    "checked_at": "2026-12-30T11:30:55.872730+08:00",
+    "index_pct": 2.677584955133616,
+    "index_time": "2026-12-31T09:59:00+08:00",
+    "checked_at": "2026-12-31T09:59:36.695609+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
     "reason": "连板指数开仓门槛满足",
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   },
   "morning_completed_at": "2026-12-30T11:31:00.874357+08:00",
   "session_finished_at": "2026-12-30T11:31:00.874357+08:00",
