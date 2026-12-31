@@ -2,7 +2,7 @@
   "cash": 200000,
   "positions": {},
   "last_scan_date": "2026-12-31",
-  "last_scan_time": "10:45:44",
+  "last_scan_time": "10:50:56",
   "pool_date": "2026-12-31",
   "pool_seen_nonempty": true,
   "valuation_stale_codes": [],
@@ -10,7 +10,7 @@
     "allowed": false,
     "index_pct": null,
     "index_time": null,
-    "checked_at": "2026-12-31T10:45:44.205400+08:00",
+    "checked_at": "2026-12-31T10:50:56.922194+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
     "reason": "883958涨幅不可用/过期",
@@ -178,6 +178,30 @@
       "next_attempt": "2026-12-31T10:10:37.871932+08:00",
       "live_signal": true,
       "sent_at": "2026-12-31T10:10:42.879099+08:00"
+    },
+    "2026-12-31|002212|UNFILLED": {
+      "key": "2026-12-31|002212|UNFILLED",
+      "title": "S19 已封板/未成交｜天融信",
+      "body": "2026-12-31T10:50:45.237237+08:00\n002212 天融信｜AI安全｜龙头\n题材封板4只；连板7\n模拟仓门槛：禁止模拟新开仓；883958涨幅 不可用。883958涨幅不可用/过期。原选股信号仍有效，不代表成交。\n指数行情时间：None；这是当时读数，不是收盘值。\n候选来自当日实时池；提醒不等于模拟买入。\n扫描证据：52882691228-1:1394\n\n记录编号：2026-12-31|002212|UNFILLED",
+      "status": "sent",
+      "created_at": "2026-12-31T10:50:45.237237+08:00",
+      "expires_at": "2026-12-31T10:52:45.237237+08:00",
+      "attempts": 1,
+      "next_attempt": "2026-12-31T10:50:45.237237+08:00",
+      "live_signal": true,
+      "sent_at": "2026-12-31T10:50:51.082596+08:00"
+    },
+    "2026-12-31|002912|UNFILLED": {
+      "key": "2026-12-31|002912|UNFILLED",
+      "title": "S19 已封板/未成交｜中新赛克",
+      "body": "2026-12-31T10:50:45.237237+08:00\n002912 中新赛克｜AI安全｜二龙头\n题材封板4只；连板3\n模拟仓门槛：禁止模拟新开仓；883958涨幅 不可用。883958涨幅不可用/过期。原选股信号仍有效，不代表成交。\n指数行情时间：None；这是当时读数，不是收盘值。\n候选来自当日实时池；提醒不等于模拟买入。\n扫描证据：52882691228-1:1394\n\n记录编号：2026-12-31|002912|UNFILLED",
+      "status": "sent",
+      "created_at": "2026-12-31T10:50:45.237237+08:00",
+      "expires_at": "2026-12-31T10:52:45.237237+08:00",
+      "attempts": 1,
+      "next_attempt": "2026-12-31T10:50:45.237237+08:00",
+      "live_signal": true,
+      "sent_at": "2026-12-31T10:50:56.922194+08:00"
     }
   },
   "fill_ids": [],
@@ -247,25 +271,41 @@
         "theme": "网络安全",
         "role": "二龙头",
         "selection_scans": 115
+      },
+      "002212": {
+        "first_selected_at": "2026-12-31T10:50:45.237237+08:00",
+        "first_evidence": "52882691228-1:1394",
+        "name": "天融信",
+        "theme": "AI安全",
+        "role": "龙头",
+        "selection_scans": 3
+      },
+      "002912": {
+        "first_selected_at": "2026-12-31T10:50:45.237237+08:00",
+        "first_evidence": "52882691228-1:1394",
+        "name": "中新赛克",
+        "theme": "AI安全",
+        "role": "二龙头",
+        "selection_scans": 3
       }
     }
   },
-  "saved_at": "2026-12-31T10:45:44.205400+08:00",
+  "saved_at": "2026-12-31T10:50:56.922194+08:00",
   "equity": 200000,
-  "valuation_at": "2026-12-31T10:45:44.205400+08:00",
+  "valuation_at": "2026-12-31T10:50:56.922194+08:00",
   "health": {
-    "cycles": 538,
-    "pool_errors": 17,
+    "cycles": 600,
+    "pool_errors": 21,
     "quote_errors": 0,
     "fills": 0,
     "first_cycle": "2026-12-31T09:59:19.091426+08:00",
-    "last_cycle": "2026-12-31T10:45:44.205400+08:00",
+    "last_cycle": "2026-12-31T10:50:56.922194+08:00",
     "entry_coverage_start": "2026-12-31T09:59:25.009706+08:00",
     "opening_delay_seconds": 1765.009706,
     "pool_ok": true,
     "quote_error": null
   },
-  "last_pool_size": 38,
+  "last_pool_size": 41,
   "last_valid_gate": {
     "allowed": true,
     "index_pct": 2.3818949284960533,
