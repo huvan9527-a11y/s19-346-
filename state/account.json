@@ -2,7 +2,7 @@
   "cash": 200000,
   "positions": {},
   "last_scan_date": "2026-12-31",
-  "last_scan_time": "10:50:56",
+  "last_scan_time": "10:56:02",
   "pool_date": "2026-12-31",
   "pool_seen_nonempty": true,
   "valuation_stale_codes": [],
@@ -10,7 +10,7 @@
     "allowed": false,
     "index_pct": null,
     "index_time": null,
-    "checked_at": "2026-12-31T10:50:56.922194+08:00",
+    "checked_at": "2026-12-31T10:56:02.391563+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
     "reason": "883958涨幅不可用/过期",
@@ -278,7 +278,7 @@
         "name": "天融信",
         "theme": "AI安全",
         "role": "龙头",
-        "selection_scans": 3
+        "selection_scans": 55
       },
       "002912": {
         "first_selected_at": "2026-12-31T10:50:45.237237+08:00",
@@ -286,26 +286,26 @@
         "name": "中新赛克",
         "theme": "AI安全",
         "role": "二龙头",
-        "selection_scans": 3
+        "selection_scans": 55
       }
     }
   },
-  "saved_at": "2026-12-31T10:50:56.922194+08:00",
+  "saved_at": "2026-12-31T10:56:02.391563+08:00",
   "equity": 200000,
-  "valuation_at": "2026-12-31T10:50:56.922194+08:00",
+  "valuation_at": "2026-12-31T10:56:02.391563+08:00",
   "health": {
-    "cycles": 600,
+    "cycles": 652,
     "pool_errors": 21,
     "quote_errors": 0,
     "fills": 0,
     "first_cycle": "2026-12-31T09:59:19.091426+08:00",
-    "last_cycle": "2026-12-31T10:50:56.922194+08:00",
+    "last_cycle": "2026-12-31T10:56:02.391563+08:00",
     "entry_coverage_start": "2026-12-31T09:59:25.009706+08:00",
     "opening_delay_seconds": 1765.009706,
     "pool_ok": true,
     "quote_error": null
   },
-  "last_pool_size": 41,
+  "last_pool_size": 43,
   "last_valid_gate": {
     "allowed": true,
     "index_pct": 2.3818949284960533,
