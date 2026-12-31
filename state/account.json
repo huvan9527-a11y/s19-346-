@@ -2,15 +2,15 @@
   "cash": 200000,
   "positions": {},
   "last_scan_date": "2026-12-31",
-  "last_scan_time": "09:59:36",
+  "last_scan_time": "10:04:40",
   "pool_date": "2026-12-31",
   "pool_seen_nonempty": true,
   "valuation_stale_codes": [],
   "market_gate": {
     "allowed": true,
-    "index_pct": 2.677584955133616,
-    "index_time": "2026-12-31T09:59:00+08:00",
-    "checked_at": "2026-12-31T09:59:36.695609+08:00",
+    "index_pct": 2.3818949284960533,
+    "index_time": "2026-12-31T10:04:00+08:00",
+    "checked_at": "2026-12-31T10:04:40.576075+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
     "reason": "连板指数开仓门槛满足",
@@ -226,7 +226,7 @@
         "name": "吉大正元",
         "theme": "数据安全",
         "role": "龙头",
-        "selection_scans": 3
+        "selection_scans": 55
       },
       "600850": {
         "first_selected_at": "2026-12-31T09:59:25.009706+08:00",
@@ -234,20 +234,20 @@
         "name": "电科数字",
         "theme": "网络安全",
         "role": "二龙头",
-        "selection_scans": 3
+        "selection_scans": 55
       }
     }
   },
-  "saved_at": "2026-12-31T09:59:36.695609+08:00",
+  "saved_at": "2026-12-31T10:04:40.576075+08:00",
   "equity": 200000,
-  "valuation_at": "2026-12-31T09:59:36.695609+08:00",
+  "valuation_at": "2026-12-31T10:04:40.576075+08:00",
   "health": {
-    "cycles": 4,
+    "cycles": 56,
     "pool_errors": 0,
     "quote_errors": 0,
     "fills": 0,
     "first_cycle": "2026-12-31T09:59:19.091426+08:00",
-    "last_cycle": "2026-12-31T09:59:36.695609+08:00",
+    "last_cycle": "2026-12-31T10:04:40.576075+08:00",
     "entry_coverage_start": "2026-12-31T09:59:25.009706+08:00",
     "opening_delay_seconds": 1765.009706,
     "pool_ok": true,
@@ -256,9 +256,9 @@
   "last_pool_size": 29,
   "last_valid_gate": {
     "allowed": true,
-    "index_pct": 2.677584955133616,
-    "index_time": "2026-12-31T09:59:00+08:00",
-    "checked_at": "2026-12-31T09:59:36.695609+08:00",
+    "index_pct": 2.3818949284960533,
+    "index_time": "2026-12-31T10:04:00+08:00",
+    "checked_at": "2026-12-31T10:04:40.576075+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
     "reason": "连板指数开仓门槛满足",
