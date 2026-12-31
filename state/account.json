@@ -2,7 +2,7 @@
   "cash": 200000,
   "positions": {},
   "last_scan_date": "2026-12-31",
-  "last_scan_time": "10:09:46",
+  "last_scan_time": "10:10:42",
   "pool_date": "2026-12-31",
   "pool_seen_nonempty": true,
   "valuation_stale_codes": [],
@@ -10,7 +10,7 @@
     "allowed": false,
     "index_pct": null,
     "index_time": null,
-    "checked_at": "2026-12-31T10:09:46.144032+08:00",
+    "checked_at": "2026-12-31T10:10:42.879099+08:00",
     "opening_limit_down": null,
     "opening_limit_down_required": false,
     "reason": "883958涨幅不可用/过期",
@@ -166,6 +166,18 @@
       "next_attempt": "2026-12-31T09:59:25.009706+08:00",
       "live_signal": true,
       "sent_at": "2026-12-31T09:59:36.695609+08:00"
+    },
+    "2026-12-31|STATUS|NO_SIGNAL": {
+      "key": "2026-12-31|STATUS|NO_SIGNAL",
+      "title": "S19 扫描正常｜本轮暂无候选",
+      "body": "2026-12-31T10:10:37.871932+08:00\n当日实时池已成功获取，本轮没有通过全部S19条件的股票。后续继续监控。\n\n记录编号：2026-12-31|STATUS|NO_SIGNAL",
+      "status": "sent",
+      "created_at": "2026-12-31T10:10:37.871932+08:00",
+      "expires_at": "2026-12-31T10:12:37.871932+08:00",
+      "attempts": 1,
+      "next_attempt": "2026-12-31T10:10:37.871932+08:00",
+      "live_signal": true,
+      "sent_at": "2026-12-31T10:10:42.879099+08:00"
     }
   },
   "fill_ids": [],
@@ -226,7 +238,7 @@
         "name": "吉大正元",
         "theme": "数据安全",
         "role": "龙头",
-        "selection_scans": 107
+        "selection_scans": 115
       },
       "600850": {
         "first_selected_at": "2026-12-31T09:59:25.009706+08:00",
@@ -234,26 +246,26 @@
         "name": "电科数字",
         "theme": "网络安全",
         "role": "二龙头",
-        "selection_scans": 107
+        "selection_scans": 115
       }
     }
   },
-  "saved_at": "2026-12-31T10:09:46.144032+08:00",
+  "saved_at": "2026-12-31T10:10:42.879099+08:00",
   "equity": 200000,
-  "valuation_at": "2026-12-31T10:09:46.144032+08:00",
+  "valuation_at": "2026-12-31T10:10:42.879099+08:00",
   "health": {
-    "cycles": 108,
+    "cycles": 118,
     "pool_errors": 0,
     "quote_errors": 0,
     "fills": 0,
     "first_cycle": "2026-12-31T09:59:19.091426+08:00",
-    "last_cycle": "2026-12-31T10:09:46.144032+08:00",
+    "last_cycle": "2026-12-31T10:10:42.879099+08:00",
     "entry_coverage_start": "2026-12-31T09:59:25.009706+08:00",
     "opening_delay_seconds": 1765.009706,
     "pool_ok": true,
     "quote_error": null
   },
-  "last_pool_size": 32,
+  "last_pool_size": 33,
   "last_valid_gate": {
     "allowed": true,
     "index_pct": 2.3818949284960533,
